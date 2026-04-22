@@ -1,0 +1,19 @@
+{
+    "login": {
+        "signinNormal": "เข้าสู่ระบบ",
+        "signin": "o365",
+        "signinOld": "ลงชื่อเข้าใช้ด้วย o365",
+        "title": "ลงชื่อเข้าใช้",
+        "logout": "ลงชื่อออก",
+        "loginFail": "ลงชื่อเข้าใช้งาน ไม่สำเร็จ",
+        "getUserInfoFail": "ดึงข้อมูลจาก Microsoft Graph ไม่สำเร็จ",
+        "password": "รหัสผ่าน",
+        "newPassword": "รหัสผ่านใหม่",
+        "confirmNewPassword": "ยืนยันรหัสผ่านรหัสผ่านใหม่",
+        "confirmPassword": "ยืนยันรหัสผ่านรหัสผ่าน",
+        "email": "อีเมล",
+        "neverChangeYourPassword?": "ยังไม่เคยเปลี่ยนรหัสผ่านใช่หรือไม่?",
+        "forgot" : "ลืมรหัสผ่าน?",
+        "selectDataArea" : "เลือกพื้นที่ของข้อมูล"
+    }
+}

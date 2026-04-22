@@ -1,0 +1,52 @@
+.module.customTable {
+    padding-bottom: 0;
+    height: 70vh;
+    width: 100%;
+    overflow: auto;
+    overflow-x: auto;
+    .boxNoData {
+        padding: 3rem 0;
+        p {
+            @extend .fontHeader;
+            font-weight: bold;
+        }
+    }
+    .ui.icon.button {
+        padding: 0px;
+        //margin: 0;
+        width: 30px;
+        height: 30px;
+        color: $gray2;
+        background-color: $masterButtonColor;
+        font-size: 13px;
+        .i.icon,
+        i.icons {
+            padding-right: 2px !important;
+            color: $gray2;
+        }
+    }
+    .ui.icon.button.btnUndo {
+        background-color: #279b54;
+        margin-right: 5px;
+        color: #fff;
+    }
+    .ui.icon.button.btnDelete {
+        background-color: #d1052c;
+        margin-right: 5px;
+        color: #fff;
+    }
+    .kQuRQn {
+        height: 52vh;
+        padding-bottom: 0 !important;
+        margin-bottom: 0 !important;
+    }
+    .ktMXMg {
+        height: 100%;
+    }
+    .hXqZQP {
+        max-height: 45vh;
+    }
+    .brRDUc {
+        padding-top: 25px;
+    }
+}

@@ -1,0 +1,102 @@
+.containerDomainManage {
+    // margin-top: 14px;
+    .wrapper-table{
+        max-height: calc(100vh - 161px);
+        overflow: auto;
+    }
+    .table thead th {
+        // padding: 8px 12px !important;
+        padding: 11px !important;
+        font-size: 16px !important;
+        background: #dddddd !important;
+        border: none;
+    
+    }
+    .celled.table tr td {
+        font-size: 14px !important;
+    }
+    .wrapperBtnTable {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .toggleActive {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .ui.toggle.checkbox input:checked ~ label:before {
+            background-color: #0891B2 !important;
+        }
+    }
+    .buttonTable {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        i.icon {
+            font-size: 14px !important;
+            height: unset !important;
+        }
+    }
+    .textActions {
+        display: none;
+    }
+    .wrapperBtnCreate {
+        display: flex;
+        justify-content: flex-end;
+        button {
+            padding: 4px !important;
+            font-size: 12px !important;
+            background: #0891B2;
+            color: #fff;
+            &:hover {
+                color: #fff;
+                background: #067692;
+            }
+        }
+        
+        .segment {
+            margin-bottom: 0px;
+            background: transparent;
+            border-radius: 4px;
+            border: 2px solid #fff;
+            margin-right: 10px;
+            .ui.toggle.checkbox input:checked ~ label:before {
+                background-color: #067692 !important;
+            }
+            label {
+                font-size: 12px !important;
+            }
+        }
+    }
+}
+@media only screen and (min-width: 0px) and (max-width: 767px) {
+    .containerDomainManage {
+        .wrapperBtnTable {
+            button {
+                margin-bottom: 4px;
+            }
+            .wrapperBtnActions {
+                display: flex;
+                align-items: center;
+            }
+            .textActions {
+                display: inline-block;
+            }
+        }
+        .table {
+            thead {
+                display: none !important;
+            }
+        }
+        .toggleActive {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            .textActions {
+                display: inline-block;
+            }
+        }
+    }
+}

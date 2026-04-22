@@ -1,0 +1,242 @@
+.module.sellOrder {
+    padding: 20px 0px;
+    .header {
+        width: 80vw;
+        position: fixed;
+        z-index: 100;
+        .addSellOrder {
+            width: 45px;
+            height: 45px;
+            background-color: $bgMaster;
+            border: 1px solid #ccc;
+            margin: 0;
+            padding: 0;
+            margin-top: 1rem;
+            .icon {
+                color: #ccc;
+                font-size: 28px;
+                width: 100%;
+                height: 100%;
+                margin-top: 10px !important;
+            }
+        }
+        .tableSellOrderHeader {
+            display: inline-flex;
+            padding: 5px;
+            width: 100%;
+            border-bottom: 1px solid #ccc;
+            padding-top: 10px;
+            .th {
+                text-align: center;
+                padding: 10px;
+                font-size: 14px;
+                font-weight: 600;
+            }
+            .customerCode,
+            .isWaitingCustomerApprove,
+            .status {
+                width: 15%;
+            }
+            .drawingNo,
+            .accountNum,
+            .custGroup {
+                width: 10%;
+            }
+            .requestType,
+            .isNormalPriority,
+            .drawingRev {
+                width: 5%;
+            }
+            .customerName,
+            .pipeType,
+            .action {
+                width: 15%;
+            }
+        }
+    }
+    .sellOrderContent {
+        padding-top: 13rem;
+        .tableSellOrderContent {
+            width: 81vw;
+            height: 70vh;
+            overflow: hidden;
+            overflow-y: scroll;
+            padding: 10px 0px;
+            .tr {
+                display: inline-flex;
+                width: 80vw;
+                color: #757575;
+                border-bottom: 1px solid #ccc;
+            }
+            .tr:hover {
+                background-color: #e6e6e6;
+                color: #000;
+                .action {
+                    .btnView {
+                        margin-right: 5px;
+                        background-color: #1e48f9;
+                        color: #fff;
+                    }
+                    .btnAdd {
+                        background-color: #f4d522;
+                        margin-right: 5px;
+                        color: #fff;
+                    }
+                    .btnDelete {
+                        margin: 0;
+                        background-color: #d1052c;
+                        color: #fff;
+                    }
+                    .btnView:disabled,
+                    .btnAdd:disabled,
+                    .btnDelete:disabled {
+                        opacity: 0.4 !important;
+                    }
+                }
+            }
+            .tableItem {
+                padding: 10px;
+            }
+            .tr:last-child {
+                border: none;
+            }
+            .customerCode,
+            .isWaitingCustomerApprove,
+            .status {
+                width: 15%;
+            }
+            .drawingNo,
+            .accountNum,
+            .custGroup {
+                width: 10%;
+            }
+            .requestType,
+            .isNormalPriority,
+            .drawingRev {
+                width: 5%;
+                text-align: center;
+            }
+            .customerName,
+            .pipeType,
+            .action {
+                width: 15%;
+            }
+            .status {
+                text-overflow: ellipsis;
+                white-space: nowrap;
+                overflow: hidden;
+                margin-top: 10px;
+                text-align: center;
+                font-size: medium;
+            }
+            .SUBMIT {
+                color: #ff0000;
+            }
+            .REJECT {
+                color: #ff0000;
+            }
+            .PRE-APPROVE {
+                color: #ecc900;
+            }
+            .WAIT-CUSTOMER-APPROVE {
+                color: #52b1ff;
+            }
+            .COMPLETE {
+                color: #87ff6a;
+            }
+            .action {
+                .btnView,
+                .btnView:disabled,
+                .btnAdd,
+                .btnAdd:disabled,
+                .btnDelete,
+                .btnDelete:disabled {
+                    margin-right: 5px;
+                    background-color: #cecece;
+                    color: #fffefe;
+                    opacity: 1 !important;
+                }
+
+                .btnDelete {
+                    margin: 0;
+                }
+            }
+        }
+        .sellOrderShowAllContent {
+            text-align: center;
+            width: 80%;
+            z-index: 200;
+            padding: 0;
+            display: inline;
+            position: absolute;
+            .ui.button {
+                font-size: 16px;
+                background-color: inherit;
+                color: $masterButtonColor;
+                .icon {
+                    margin-left: 10px;
+                }
+            }
+        }
+    }
+}
+
+.module.inputForm .editorInputHtml.drawingOrder {
+    height: 100px !important;
+    border: 1px solid #a8a8a8 !important;
+}
+.tableItem.status {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    margin-top: 10px;
+    text-align: center;
+    font-size: medium;
+    .SUBMIT {
+        color: #ff0000;
+    }
+    .REJECT {
+        color: #ff0000;
+    }
+    .PRE-APPROVE {
+        color: #ecc900;
+    }
+    .WAIT-CUSTOMER-APPROVE {
+        color: #52b1ff;
+    }
+    .COMPLETE {
+        color: #87ff6a;
+    }
+}
+.tableItem.action {
+    .btnView {
+        margin-right: 5px;
+        background-color: #1e48f9;
+        color: #fff;
+    }
+    .btnView:hover {
+        background-color: #1e4af963;
+        margin-right: 5px;
+        color: #fff;
+    }
+    .btnAdd {
+        background-color: #f4d522;
+        margin-right: 5px;
+        color: #fff;
+    }
+    .btnAdd:hover {
+        background-color: #f4d52257;
+        margin-right: 5px;
+        color: #fff;
+    }
+    .btnDelete {
+        margin: 0;
+        background-color: #d1052c;
+        color: #fff;
+    }
+    .btnView:disabled,
+    .btnAdd:disabled,
+    .btnDelete:disabled {
+        opacity: 0.4 !important;
+    }
+}

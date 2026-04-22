@@ -1,0 +1,8 @@
+{
+    "share": {
+        "rowsPerPage": "Rows",
+        "rangeSeparator": "of",
+        "noData": "No Data",
+        "welcomeText" : "Welcome"
+    }
+}

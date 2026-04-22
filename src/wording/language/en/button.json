@@ -1,0 +1,22 @@
+{
+    "button": {
+        "addTube": "Add Tube",
+        "addFin": "Add Fin",
+        "createDrawing": "Create Drawing",
+        "del": "Delete",
+        "addPlate": "Add Plate",
+        "update": "Update",
+        "updateData": "Submit Update",
+        "back": "Back",
+        "add": "Add",
+        "submit": "Submit",
+        "save": "Save",
+        "reject": "Reject",
+        "cancel": "Cancel",
+        "cancelUpdate": "Cancel update",
+        "approve": "Approve",
+        "question": "Recheck",
+        "delegate": "Delegate",
+        "createProject": "Create Project"
+    }
+}

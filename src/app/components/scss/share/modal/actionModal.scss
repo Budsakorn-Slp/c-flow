@@ -1,0 +1,110 @@
+.module.actionModal {
+  .question {
+    p {
+    }
+  }
+  .ui.button{
+      font-size: 16px;
+      padding:10px;
+      margin: 0 !important;
+      background-color: $masterButtonColor;
+      color: #ccc;
+    }
+  .warning {
+    p {
+      color: $primary;
+    }
+  }
+  .danger {
+    p {
+      color: $primary;
+    }
+    .dialogHeader {
+      padding-top: 5px;
+    }
+    .boxImageClose{
+      margin-top: 15px;
+    }
+    
+  }
+  .headerBG {
+    height: 65px;
+    &.warning {
+      background-color: $gray3;
+    }
+    &.danger {
+      background-color: $gray3;
+    }
+    &.detail {
+      background-color: $gray3;
+    }
+  }
+  > .header {
+    border: none !important;
+    padding: 15px !important;
+    // background-color: $colorErrorModalBG;
+  }
+  > .actions {
+    border: none !important;
+    padding: 15px !important;
+  }
+
+  .boxHeaderContent {
+    // height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    .boxImageClose {
+      width: $sizeIconCloseModalErrorWidth;
+      height: $sizeIconCloseModalErrorHeight;
+      display: inline-block;
+      position: absolute;
+      right: 15px;
+      top: -5px;
+      opacity: 0.3;
+      cursor: pointer;
+      img {
+        display: block !important;
+        width: 100%;
+        height: 100%;
+      }
+      &:hover {
+        opacity: unset;
+      }
+    }
+
+    .boxImageLogo {
+      width: $sizeIconLogoModalErrorWidth;
+      height: $sizeIconLogoModalErrorHeight;
+      display: inline-block;
+      img {
+        display: block !important;
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    .boxTextHeader {
+      p {
+        font-size: 16px;
+        font-weight: bold;
+      }
+    }
+  }
+  .boxTextDetail {
+    min-height: 9vh;
+    max-height: 60vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+  }
+  .boxAction {
+    margin-top: 1.5rem;
+    text-align: center;
+    position: absolute;
+    z-index: 999;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 5px;
+  }
+}

@@ -1,0 +1,347 @@
+.module.setupDisplay {
+    p {
+        color: white;
+    }
+}
+.module.tabletask {
+    height: 100vh;
+    padding: 2vh;
+
+    p {
+        color: white;
+    }
+    .tablelist {
+        height: 85vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+    }
+    .itemInfo {
+        padding: 15px;
+        border-style: groove;
+        border-width: 1px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+}
+
+.module.setupTable {
+    padding: 25px;
+    border-radius: 20px;
+    background-color: rgba(229, 229, 229, 0.44);
+    p {
+        color: white;
+    }
+}
+.module.tabletaskOnJob {
+    height: 100vh;
+    padding: 2vh;
+    p {
+        color: white;
+    }
+    .itemsBoxDetail {
+        // margin-top: 1vh;
+        background-color: rgba(105, 105, 105, 0.909);
+        padding: 10px;
+        border-radius: 10px;
+        // padding-top: 2vh;
+        height: 20vh; //28.5vh;
+        overflow-y: hidden;
+        overflow-x: hidden;
+        margin-bottom: 1vh;
+    }
+    .itemsJobDetail {
+        margin-top: 1vh;
+        background-color: rgba(105, 105, 105, 0.909);
+        padding: 10px;
+        border-radius: 10px;
+        // padding-top: 2vh;
+        height: 38.5vh;
+        overflow-y: hidden;
+        overflow-x: hidden;
+        &.normal {
+            height: 19vh;
+        }
+        .itemScrool {
+            overflow-x: hidden;
+            overflow-y: auto;
+            height: 95%;
+        }
+        .item {
+            margin-bottom: 1vh;
+            padding: 10px;
+            border-style: solid;
+            border-width: 1px;
+            border-color: #adadad;
+            border-radius: 10px;
+            cursor: pointer;
+            &.nonecursor {
+                cursor: default;
+            }
+        }
+    }
+    .itemsJobDetail.active {
+        border: 2.5px white solid;
+    }
+    .manage {
+        margin-top: 1vh;
+        height: 81vh;
+        // padding: 5px;
+        // border-style: solid;
+        // border-width: 1px;
+        // border: 1px white solid;
+        border-radius: 10px;
+        overflow-x: hidden;
+        overflow-y: hidden;
+        &.scroll {
+            // overflow-x: auto;
+        }
+    }
+    .manage.active {
+        border: 2.5px white solid;
+    }
+    .itemJobDetail {
+        margin-top: 1vh;
+        height: 67%;
+        overflow-x: auto;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: rgba(61, 60, 60, 0.909);
+        .item-detail {
+            // margin-bottom: -10px;
+        }
+    }
+    .itemJobTime {
+        margin-top: 1vh;
+        height: 30%;
+        overflow-x: auto;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: rgba(61, 60, 60, 0.909);
+    }
+    .workerList {
+        padding: 20px;
+        border-radius: 10px;
+        background-color: rgba(105, 105, 105, 0.909);
+        // margin-top: 1vh;
+        // height: 58.5vh;
+        height: 100%;
+
+        .itemsL {
+            padding-top: 10px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            // height: 43vh;
+            min-height: 20vh;
+            max-height: 64vh;
+            .item {
+                [tabindex]:focus {
+                    outline: 2px white solid;
+                }
+            }
+            .item:focus {
+                outline: 1px white solid;
+                background-color: red;
+            }
+        }
+    }
+    .startJobItem {
+        padding: 4vh;
+        padding-top: 6vh;
+        border-radius: 10px;
+        background-color: rgba(105, 105, 105, 0.909);
+        margin-top: 1vh;
+        height: 58.5vh;
+    }
+}
+.displayLanding {
+    // width: 500px;
+    text-align: center;
+}
+
+.loginAdmin {
+    display: inline-block;
+    padding: 7vh;
+    background-color: white;
+    border-radius: 2vh;
+    text-align: center;
+    // width: 50vh;
+}
+.waitingText {
+    font-size: 4em;
+    color: white;
+    margin-top: 4vh;
+}
+
+.borderJobTime {
+    border: 1px solid #fff;
+}
+
+.textSizeCaption {
+    font-size: 1em;
+}
+
+.displayWorker {
+    width: 100%;
+    height: 100%;
+    margin-top: 2vh; //10vh;
+    // padding-right: 3vw;
+    // padding-left: 3vw;
+    // padding-right: 2vw;
+    // padding-left: 2vw;
+    // padding-bottom: 100px;
+
+    .setupView {
+        .ui.container {
+            width: auto;
+            margin-left: auto !important;
+            margin-right: auto !important;
+            .modalHeaderText {
+                text-align: center;
+                margin-top: 2vh;
+                font-size: 2em;
+                margin-bottom: 2vh;
+                color: white;
+            }
+            .ui.form .field .ui.input input,
+            .ui.form .fields .field .ui.input input {
+                text-align: center;
+                font-size: 2em;
+                height: 4vh !important;
+                border-radius: 2vh;
+                min-height: 1.714286em;
+            }
+            .ui.selection.dropdown {
+                // height: 5vh;
+                line-height: 3vh;
+                border-radius: 2vh;
+                .icon {
+                    line-height: 3vh;
+                }
+            }
+        }
+    }
+
+    .ui {
+        width: auto;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        .ui.form .field .ui.input input,
+        .ui.form .fields .field .ui.input input {
+            text-align: center;
+            font-size: 2em;
+            height: 3vh;
+            border-radius: 1vh;
+        }
+    }
+
+    .inputWithRef {
+        text-align: center;
+        font-size: 1.2em;
+        height: 3vh;
+        border-radius: 1vh;
+        width: 100%;
+    }
+}
+
+.display.modalInput {
+    .ui.form .field .ui.input input,
+    .ui.form .fields .field .ui.input input {
+        padding: 1vh !important;
+        font-weight: 200;
+        text-align: center;
+        font-size: 4em;
+        height: 7vh;
+        border-radius: 1vh;
+    }
+    .inputHeaderTitle {
+        padding-top: 3.5vh;
+        padding-bottom: 3vh;
+        .modalHeaderText {
+            font-size: 4em;
+        }
+    }
+    .inputWithRef {
+        text-align: center;
+        font-size: 4.5em;
+        height: 6vh;
+        border-radius: 1vh;
+        width: 100%;
+    }
+}
+
+.itemTask {
+    overflow-wrap: break-word;
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+.reportViewSummary {
+    .reportHeaderText {
+        font-size: 2em;
+    }
+    .detailSummary {
+        height: 22vh;
+        background-color: #adb8c738;
+        padding: 1vh;
+        .itemTaskHeader {
+            font-size: 1.4em; //1.7em;
+            font-weight: 900;
+        }
+    }
+    .detailWrapData {
+        font-size: 1em !important;
+        height: 12.3vh;
+        overflow-y: auto;
+        overflow-x: hidden;
+        margin-top: 0.8vh;
+    }
+}
+
+.subTitleDetailMode {
+    overflow-x: auto;
+    height: 71vh;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+    .itemsListMark {
+        background-color: gainsboro;
+    }
+    .itemTask {
+        font-size: 1.4em;
+    }
+}
+
+.Tab:focus {
+    outline: none;
+    box-shadow: 0px 0px 5px 2px #61c5fa !important;
+}
+
+*[tabindex]:focus {
+    outline: 2px white solid;
+}
+
+.button:focus {
+    background-color: red;
+}
+
+.suggestUiForKeyboardMode {
+    .title {
+        padding: 10px 0px;
+        font-size: 1.8rem;
+    }
+    .layoutClick {
+        margin: 20px 0px;
+        border: 1px gray solid;
+        padding: 20px;
+        width: 20vw;
+    }
+}
+
+.titleItemText {
+    font-size: 1.4rem;
+}
+@media screen and (max-width: 768px) {
+    .ui.selection.dropdown {
+        // height: 5vh;
+        width: 100%;
+    }
+}

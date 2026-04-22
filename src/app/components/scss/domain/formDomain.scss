@@ -1,0 +1,40 @@
+.containerDomain {
+    display: flex;
+    justify-content: center;
+    .domainCard {
+        background-color: transparent;
+        // margin-top: 3rem;
+        padding: 30px;
+        font-size: 18px;
+        // border-radius: 16px;
+        align-items: center;
+        width: 50%;
+        border: 3px solid #F97316;
+        h1 {
+            // color: #f0b9a4;
+            text-align: center;
+        }
+        label {
+            font-size: 14px;
+        }
+        .ui.input {
+            margin: 5px 0 10px;
+        }
+
+        .buttonExpire {
+            display: flex;
+            justify-content: center;
+            button {
+                font-size: 12px;
+                margin-top: 10px;
+                margin-right: 8px;
+                line-height: 18px;
+            }
+        }
+    }
+}
+@media only screen and (min-width: 0px) and (max-width: 1440px) {
+    .domainCard {
+        width: 100% !important;
+    }
+}

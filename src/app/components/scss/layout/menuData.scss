@@ -1,0 +1,31 @@
+.layoutMasterWebsite {
+    // background: #FFF1F2;
+    background: #fff;
+    // background-image:url('/assets/images/bg-mountain.jpg');
+    background-image: url('/assets/images/bg-doc-test3.png');
+
+    background-position: top center, /* this positions the first image */ bottom center;
+    background-repeat: repeat-y;
+    /* background: url(images/bg.jpg) no-repeat center center fixed; */
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    // .menu-nav-container {
+    //     // background: #f0b9a4;
+    //     // border-radius: 50px;
+    //     // background: #f4caba;
+    //     // box-shadow: 5px 5px 20px #f0b9a4, -5px -5px 20px #ffe8d6;
+    // }
+}
+// f0b9a4
+.bg-main-cover {
+    background-image: url('/assets/images/bg-doc-test3.png');
+    background-position: top center, /* this positions the first image */ bottom center;
+    background-repeat: repeat-y;
+    /* background: url(images/bg.jpg) no-repeat center center fixed; */
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+}

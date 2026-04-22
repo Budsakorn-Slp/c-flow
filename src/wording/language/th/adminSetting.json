@@ -1,0 +1,61 @@
+{
+    "user": {
+        "firstName": "ชื่อ",
+        "lastName": "นามสกุล",
+        "gender": "เพศ",
+        "dateOfBirth": "วันเกิด",
+        "empId": "รหัสพนักงาน",
+        "email": "อีเมล",
+        "recoveryEmail": "อีเมลสำรอง",
+        "mobile": "เบอร์โทรศัพท์ส่วนตัว",
+        "tel": "เบอร์",
+        "ext": "เบอร์ต่อ",
+        "teamId": "รหัสทีม",
+        "directReportUserId": "รหัสผู้ใช้รายงานโดยตรง",
+        "jobId": "รหัสงาน",
+        "startWorkingDate": "วันเริ่มการทำงาน",
+        "endWorkingDate": "วันที่สิ้นสุดการทำงาน",
+        "level": "ระดับ",
+        "th": "ไทย",
+        "en": "อังกฤษ",
+        "fullname": "ชื่อ-นามสุกล",
+        "costCenterId": "รหัสหน่วยงาน",
+        "costCenterName": "ชื่อหน่วยงาน",
+        "delegate": "มอบอำนาจ",
+        "updateInfo": "แก้ไขข้อมูลส่วนตัว",
+        "changeImage": "แก้ไขรูปภาพ",
+        "rfid": "RFID",
+
+        "": "",
+        "": "",
+        "": ""
+    },
+    "social": {
+        "name": "ชื่อ",
+        "description": "รายละเอียด",
+        "imageIcon": "รูปไอคอน",
+        "refUrl": "ลิ้งโซเชียล"
+    },
+    "job": {
+        "isActive": "isActive",
+        "isPermanent": "isPermanent",
+        "salaryRange": "salaryRange"
+    },
+    "teams": {
+        "nameTh": "ชื่อ(ไทย)",
+        "nameEn": "ชือ(อังกฤษ)",
+        "descriptionTh": "รายละเอียด(ไทย)",
+        "descriptionEn": "รายละเอียด(อังกฤษ)",
+        "costCenterId": "รหัสศูนย์ต้นทุน",
+        "location": "สถานที่",
+        "email": "Email",
+        "teamLimit": "teamLimit",
+        "teamAdmins": "teamAdmins",
+        "teamAdminCanApproveAnnouncement": "teamAdminCanApproveAnnouncement",
+        "approveAnnouncementUserId": "approveAnnouncementUserId",
+        "job": "งาน",
+        "limit": "จำกัด",
+        "no": "ลำดับ",
+        "": ""
+    }
+}

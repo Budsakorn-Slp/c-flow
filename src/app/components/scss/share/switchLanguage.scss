@@ -1,0 +1,8 @@
+.module.switchLanguage {
+  display: flex;
+  .language-item {
+    &.select {
+      background-color: #ccc;
+    }
+  }
+}

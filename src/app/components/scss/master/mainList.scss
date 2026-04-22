@@ -1,0 +1,15 @@
+.masterData {
+    padding: 20px 0px;
+    .header {
+        // width: 100vw;
+        // position: fixed;
+        // z-index: 100;
+    }
+    .tableMasterDataHeader {
+        display: inline-flex;
+        padding: 5px;
+        width: 100%;
+        border-bottom: 1px solid #ccc;
+        padding-top: 10px;
+    }
+}

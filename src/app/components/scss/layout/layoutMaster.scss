@@ -1,0 +1,232 @@
+.module.layoutMaster {
+	background-color: $bgMaster;
+	@extend .customContainer;
+	height: 100vh;
+	.boxBody {
+		background-color: $bgMaster;
+		display: flex;
+		flex: 1;
+		height: 100vh;
+		flex-direction: column;
+		.boxHeader.expand {
+			width: 250px;
+			.item {
+				.userImage,
+				.itemIcon {
+					width: 100%;
+					padding: 5px;
+					display: inline-flex;
+					height: 50px;
+					.imageItem {
+						width: 30%;
+						img.ui.image {
+							margin-top: 10px;
+						}
+					}
+					.contentItem {
+						width: 70%;
+						.fullName {
+							margin-top: -5px;
+							p {
+								padding-top: 5px;
+								font-size: 14px;
+							}
+						}
+						.logout {
+							margin-top: -10px;
+						}
+						.headerText {
+							margin-top: 10px;
+							font-weight: 400;
+							text-align: left;
+							p {
+								font-size: 13px;
+							}
+						}
+					}
+				}
+			}
+			.item.bottom {
+				left: 140px;
+				p {
+					padding-left: 15px;
+				}
+				.language {
+					padding-left: 8px;
+				}
+			}
+			.item.logo {
+				img.ui.image {
+					width: 180px;
+					height: 40px;
+				}
+			}
+		}
+
+		.boxHeader {
+			position: fixed;
+			left: 0;
+			z-index: 200;
+			height: 100vh;
+			width: 85px;
+			background-color: $bgMaster;
+			border-right: 1px solid #ccc;
+			box-shadow: 3px 0px 7px #ccc;
+			border-top-right-radius: 10px;
+			.item.logo {
+				height: 65px;
+				padding: 10px 5px;
+				display: inline-flex;
+				i.icon {
+					width: auto !important;
+					margin-right: 10px;
+					margin-top: 10px;
+					padding-top: 0;
+					font-size: 25px;
+				}
+				img.ui.image {
+					width: 40px;
+					height: 40px;
+				}
+			}
+			.item {
+				height: 50px;
+				overflow: hidden;
+				cursor: pointer;
+				width: 100%;
+				.userImage,
+				.itemIcon {
+					width: 100%;
+					text-align: center;
+					// margin-top: -10px;
+					height: 40px;
+					img.ui.image {
+						left: 45%;
+						transform: translate(-45%, 0);
+						width: 30px;
+						height: 30px;
+						border-radius: 5px;
+						margin-top: 5px;
+					}
+					.logout,
+					.fullName {
+						text-align: left;
+					}
+					.fullName {
+						font-weight: 700;
+						padding-top: 5px;
+						p {
+							text-overflow: ellipsis;
+							white-space: nowrap;
+							height: 30px;
+							overflow: hidden;
+							width: 20ch;
+						}
+					}
+				}
+				i.icon {
+					padding-top: 5px;
+					text-align: center;
+					font-size: 30px;
+					margin: 0;
+					// margin-right: 10px;
+					// width: 100%;
+				}
+				.logout {
+					p {
+						font-size: 12px;
+					}
+					cursor: pointer;
+				}
+			}
+			.item.active {
+				background-color: #e8e8e8;
+			}
+			.item.line {
+				border-top: 1px solid #ccc;
+				width: 100%;
+				height: 1px;
+				padding: 0;
+			}
+			.item.bottom {
+				position: fixed;
+				left: 0;
+				bottom: 0;
+				display: inline-table;
+				padding: 0;
+				padding-bottom: 10px;
+				width: 250px;
+				p {
+					font-size: 12px;
+					padding-left: 8px;
+				}
+				.language {
+					img.ui.image {
+						display: inline;
+						width: 25px;
+					}
+				}
+			}
+		}
+		.boxMenu {
+			// flex: 0 0 auto;
+			// height: 5vh;
+		}
+		.boxContent {
+			// flex: 1;
+			// display: flex;
+			padding-bottom: 50px;
+			height: 100vh;
+			.contentBox {
+				// flex: 1;
+				background-color: $bgMaster;
+				@extend .customContainer;
+				padding-top: 2rem;
+				width: 100%;
+				// overflow-x: hidden;
+				padding-bottom: 100px;
+			}
+		}
+		.boxHeader.mobile {
+			width: 100vw;
+			z-index: 200;
+			position: fixed;
+			left: 0;
+			height: 45px;
+			background-color: #f9f9f9;
+			.item.logo {
+				height: 65px;
+				padding: 10px 5px;
+				display: inline-flex;
+				img.ui.image {
+					width: 30px;
+					height: 30px;
+				}
+				i.icon {
+					width: auto !important;
+					margin-right: 10px;
+					margin-top: 3px;
+					padding-top: 0;
+					font-size: 25px;
+				}
+			}
+		}
+		.boxHeader.mobile.expand {
+			height: 100%;
+			// background-color: red;
+			width: 80vw;
+			.item.bottom {
+				height: 100vh;
+				top: 80%;
+				left: 50vw;
+			}
+		}
+	}
+	.logoImageHeader {
+		img {
+			width: 8rem;
+			margin: 0;
+			display: inline-flex;
+		}
+	}
+}

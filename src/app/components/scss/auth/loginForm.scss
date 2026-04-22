@@ -1,0 +1,23 @@
+.module.loginForm {
+  // padding-top: $paddingPageWithHeader;
+  .image-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .image {
+      max-width: 100%;
+      img {
+        width: 100%;
+        display: block;
+      }
+    }
+  }
+  .text-box {
+    text-align: left;
+    p {
+      margin: 0;
+      font-weight: bold;
+      @extend .fontHeaderBody;
+    }
+  }
+}

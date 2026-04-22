@@ -1,0 +1,17 @@
+{
+    "master": {
+        "setings": "Settings",
+        "noData": "No data",
+        "oilPrice": "Oil Price",
+        "detailOilPriceTitle" : "(Retail price in Bangkok and its vicinity)",
+        "exchange": "Exchange",
+        "buyingSight": "Buying sight",
+        "buyingTransfer": "Buying transfer",
+        "selling": "Avg. selling rate",
+        "updateDate": "Update date",
+        "announcements": "Announcements"
+    },
+    "unit": {
+        "baht": "Baht"
+    }
+}

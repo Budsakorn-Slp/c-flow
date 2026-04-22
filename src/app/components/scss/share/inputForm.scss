@@ -1,0 +1,110 @@
+.module.inputForm {
+  width: 100%;
+  .formField {
+    margin: 0 !important;
+
+    &.pickerType {
+      position: relative;
+    }
+  }
+
+  .disabledInput {
+    opacity: 0.45;
+  }
+
+  .boxViewValue {
+    background-color: $colorBgViewValue;
+    padding: 1rem;
+    p {
+      margin: 0 !important;
+      @extend .fontBody;
+    }
+
+    &.mini {
+      width: 20%;
+    }
+    &.small {
+      width: 50%;
+    }
+  }
+
+  .labelInput {
+    p {
+      margin: 0 !important;
+    }
+
+    .subject,
+    .required {
+      @extend .fontBody;
+      font-weight: bold;
+      display: inline-block;
+    }
+    .subject {
+    }
+    .required {
+      color: $colorErrorText;
+    }
+  }
+
+  .boxDatePicker {
+    > .MuiFormControl-root {
+      display: none !important;
+    }
+  }
+  .textValid {
+    color: $colorErrorText;
+  }
+
+  .hidePicker {
+    display: none;
+  }
+  .inputPicker,
+  .inputFile {
+    opacity: unset !important;
+    input {
+      opacity: unset !important;
+    }
+  }
+  .btnPicker,
+  .btnUploadFile {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    button {
+      transform: translateX(-30%);
+    }
+  }
+
+  .boxColumSubjectTop {
+    padding-top: 1rem !important;
+  }
+
+  .headerBoxHeaderTap {
+    @extend .fontHeader;
+    font-weight: bold;
+  }
+
+  .editorInputHtml {
+    height: 275px !important;
+    border: 1px solid #f1f1f1 !important;
+    padding: 5px !important;
+    border-radius: 2px !important;
+    background-color: #fff;
+  }
+
+  .boxInputUploadFile {
+    display: flex;
+    .inputBox {
+      flex: 1;
+    }
+    .actionBox {
+      flex: 0 0 auto;
+      button {
+        height: 100%;
+        margin-right: 0;
+        margin-left: 0.5rem;
+      }
+    }
+  }
+}

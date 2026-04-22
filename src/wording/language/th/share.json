@@ -1,0 +1,8 @@
+{
+    "share": {
+        "rowsPerPage": "จำนวน",
+        "rangeSeparator": "จาก",
+        "noData": "ไม่พบข้อมูล",
+        "welcomeText" : "สวัสดี"
+    }
+}

@@ -1,0 +1,43 @@
+.module.layoutDisplay {
+    // background-color: rgb(17, 26, 38);
+    // padding-top: $paddingPageWithHeader + $paddingHeaderToContent;
+    // padding-bottom: $paddingBottomToContent;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, #fffdfc 0%, #fffdfc 50%, #f4caba 50%, #f4caba 100%);
+    height: 100vh;
+    height: calc(var(--vh, 1vh) * 100);
+    overflow-x: hidden;
+    overflow-y: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 15px;
+    .headerSection {
+        position: absolute;
+        top: 0;
+        height: 5vh;
+        width: 100vw;
+        .headerText {
+            padding-right: 3vw;
+            padding-top: 1.2vh;
+            text-align: right;
+            font-size: 1.8em;
+            color: white;
+        }
+    }
+    .contentSection {
+        // padding-top: 0vh;
+        // padding-bottom: 2vh;
+        width: 100%;
+        // padding-top: 1vh;
+        // padding-bottom: 1vh;
+        // height: 100vh;
+        // width: 100%;
+    }
+}
+
+.module.layoutDisplay.backgroundBlack {
+    background-color: rgb(17, 26, 38);
+}

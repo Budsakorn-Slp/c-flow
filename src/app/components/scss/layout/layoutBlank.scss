@@ -1,0 +1,16 @@
+.layoutBlankMaster {
+    background: transparent;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.module.layoutBlank {
+    width: 100%;
+    height: 100vh;
+}
+@media only screen and (min-width: 0px) and (max-width: 767px) {
+    .layoutBlank {
+        padding: 10px !important;
+    }
+}

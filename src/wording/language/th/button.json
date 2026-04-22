@@ -1,0 +1,22 @@
+{
+    "button": {
+        "addTube": "Add Tube",
+        "addFin": "Add Fin",
+        "createDrawing": "Create Drawing",
+        "del": "ลบ",
+        "addPlate": "Add Plate",
+        "update": "แก้ไข",
+        "updateData": "ยืนยัน",
+        "back": "ย้อนกลับ",
+        "add": "เพิ่มเอกสาร",
+        "submit": "ยืนยัน",
+        "save": "บันทึก",
+        "reject": "ไม่อนุมัติ",
+        "cancel": "ยกเลิก",
+        "cancelUpdate": "ยกเลิกแก้ไข",
+        "approve": "อนุมัติ",
+        "question": "ตรวจสอบข้อมูล",
+        "delegate": "ให้สิทธิ์",
+        "createProject": "เพิ่มโปรเจ็ค"
+    }
+}

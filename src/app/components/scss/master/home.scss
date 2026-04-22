@@ -1,0 +1,28 @@
+.customMasterHome {
+    .ui.card {
+        margin: 10px;
+        .header {
+            text-overflow: ellipsis;
+            overflow: hidden;
+            /* width: 160px; */
+            height: 1.2em;
+            white-space: nowrap;
+        }
+    }
+}
+
+.module.masterData {
+    .customMasterFormBorder {
+        padding: 40px 0px;
+    }
+    .ui.button {
+        padding: 10px;
+        font-size: 1.4rem;
+        line-height: 1.4rem;
+    }
+    .addItem {
+        margin-top: 20px;
+    }
+}
+.wrapper-fuel-main {
+}

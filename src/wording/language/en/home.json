@@ -1,0 +1,12 @@
+{
+    "home": {
+        "title": "NPI System",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "user": "User",
+        "action": "Action",
+        "count": "Count",
+        "topActionByUser": "Top action by user",
+        "version": "Version"
+    }
+}

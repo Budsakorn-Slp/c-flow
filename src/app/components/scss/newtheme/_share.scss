@@ -1,0 +1,109 @@
+@import './colors';
+
+.wrapper-loading-text {
+    .wrap-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        padding: 12px 48px;
+        color: #ffffff;
+        background: linear-gradient(to right, #4d4d4d 0, white 10%, #4d4d4d 20%);
+        background-position: 0;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shine 3s infinite linear;
+        animation-fill-mode: forwards;
+        -webkit-text-size-adjust: none;
+        font-weight: 600;
+        font-size: 16px;
+        text-decoration: none;
+        white-space: nowrap;
+    }
+}
+
+@keyframes shine {
+    0% {
+        background-position: 0;
+    }
+    60% {
+        background-position: 180px;
+    }
+    100% {
+        background-position: 180px;
+    }
+}
+
+.ql-container,
+.ql-toolbar {
+    background: #fff !important;
+    .ql-editor {
+        min-height: 270px;
+        overflow-y: auto;
+        h1 {
+            font-size: 22px !important;
+        }
+        h2 {
+            font-size: 20px !important;
+        }
+        h3 {
+            font-size: 16px !important;
+        }
+        p {
+            font-size: 14px !important;
+        }
+    }
+}
+.user-card-template {
+    background: linear-gradient(230deg, $color1 9%, $color2 31%, $color3 100%) !important;
+    .user-card-image {
+        transition: all;
+    }
+    &:hover {
+        cursor: pointer;
+        .user-card-image {
+            transition-duration: 500ms;
+            transform: scale(1.15);
+        }
+    }
+}
+.container-tab-select {
+    max-height: calc(100vh - 300px);
+    overflow-x: auto;
+    height: 100vh;
+}
+.search-date-document {
+    label {
+        margin: 0 4px !important;
+    }
+}
+.table-body-non-overflow-y {
+    overflow-y: unset !important;
+}
+.announceText {
+    // font-size: 12px;
+    p {
+        font-size: 12px;
+    }
+}
+@media screen and (min-width: 0px) and (max-width: 768px) {
+    .container-tab-select {
+        max-height: 100%;
+        overflow-x: auto;
+    }
+    .search-date-document {
+        .input {
+            width: 100% !important;
+        }
+    }
+}
+@media screen and (min-width: 1919px) {
+    .wrapper-navbar-top {
+        margin: 0 auto;
+        width: 1920px;
+    }
+}
+.afterTextRequire::after {
+    content: ' *';
+    color: #db2828;
+}

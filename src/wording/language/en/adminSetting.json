@@ -1,0 +1,60 @@
+{
+    "user": {
+        "firstName": "FirstName",
+        "lastName": "LastName",
+        "gender": "Gender",
+        "dateOfBirth": "Date Of Birth",
+        "empId": "Employee Id",
+        "email": "Email",
+        "recoveryEmail": "Recovery Email",
+        "mobile": "Mobile",
+        "tel": "Tel",
+        "ext": "Ext",
+        "teamId": "Team Id",
+        "directReportUserId": "Direct Report UserId",
+        "jobId": "Job Id",
+        "startWorkingDate": "Start Working Date",
+        "endWorkingDate": "End Working Date",
+        "level": "Level",
+        "th": "TH",
+        "en": "EN",
+        "fullname": "FullName",
+        "costCenterId": "Cost Center Id",
+        "costCenterName": "Cost Center Name",
+        "delegate": "Delegate",
+        "updateInfo": "Update info",
+        "changeImage": "Change user Image",
+        "rfid": "RFID",
+        "": "",
+        "": "",
+        "": ""
+    },
+    "social": {
+        "name": "Name",
+        "description": "Description",
+        "imageIcon": "Image Icon",
+        "refUrl": "Social Url"
+    },
+    "job": {
+        "isActive": "isActive",
+        "isPermanent": "isPermanent",
+        "salaryRange": "salaryRange"
+    },
+    "teams": {
+        "nameTh": "Name (ภาษาไทย)",
+        "nameEn": "Name (English)",
+        "descriptionTh": "Description (ภาษาไทย)",
+        "descriptionEn": "Description (English)",
+        "costCenterId": "CostCenter ID",
+        "location": "Location",
+        "email": "Email",
+        "teamLimit": "Team Limit",
+        "teamAdmins": "Team Admins",
+        "teamAdminCanApproveAnnouncement": "Team admin can approve announcement",
+        "approveAnnouncementUserId": "Approve announcement user",
+        "job": "Job",
+        "limit": "Limit",
+        "no": "No.",
+        "": ""
+    }
+}

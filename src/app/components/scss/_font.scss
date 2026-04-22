@@ -1,0 +1,56 @@
+@function getFontSize($block) {
+    @return map-get($fontSize, $block);
+}
+
+@mixin font-size($size) {
+    font-size: $size + px;
+    font-size: ($size / 10) + rem;
+}
+
+@mixin font-size-imp($size) {
+    font-size: $size + px !important;
+    font-size: ($size / 10) + rem !important;
+}
+
+$fontSize: (
+    'mini': 16,
+    'body': 18,
+    'header': 20,
+    'headerBody': 25,
+    'headerPage': 32,
+    'settingValueView': 24,
+    'stepHeader': 16
+);
+
+.fontMini {
+    @include font-size(getFontSize('mini'));
+}
+
+.fontBody {
+    @include font-size(getFontSize('body'));
+    line-height: 25px;
+}
+
+.fontBodyImportant {
+    @include font-size-imp(getFontSize('body'));
+}
+
+.fontHeader {
+    @include font-size-imp(getFontSize('header'));
+}
+
+.fontHeaderBody {
+    @include font-size(getFontSize('headerPage'));
+}
+
+.fontHeaderPage {
+    @include font-size(getFontSize('headerPage'));
+}
+
+.fontSettingValueView {
+    @include font-size(getFontSize('settingValueView'));
+}
+
+.fontStep {
+    @include font-size-imp(getFontSize('stepHeader'));
+}

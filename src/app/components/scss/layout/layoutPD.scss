@@ -1,0 +1,39 @@
+.module.layoutPD {
+  background-color: #fff;
+  // padding-top: $paddingPageWithHeader + $paddingHeaderToContent;
+  // padding-bottom: $paddingBottomToContent;
+  height: 100vh;
+  height: calc(var(--vh, 1vh) * 100);
+  // overflow-x: hidden;
+  // overflow-y: hidden;
+  display: flex;
+  justify-content: center;
+  // align-items: center;
+  flex: 1;
+  padding: 24px 40px;
+  .headerSection {
+    position: absolute;
+    top: 0;
+    height: 5vh;
+    width: 100vw;
+    .headerText {
+      padding-right: 3vw;
+      padding-top: 1.2vh;
+      text-align: right;
+      font-size: 1.8em;
+    }
+  }
+  .contentSection {
+    // padding-top: 0vh;
+    // padding-bottom: 2vh;
+    width: 100%;
+    // padding-top: 1vh;
+    // padding-bottom: 1vh;
+    // height: 100vh;
+    // width: 100%;
+  }
+}
+
+.module.layoutDisplay.backgroundBlack {
+  background-color: #fff;
+}

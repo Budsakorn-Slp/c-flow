@@ -1,0 +1,49 @@
+.layoutHelper {
+    // margin: 10px;
+    text-align: left;
+    .helperKey {
+        position: fixed;
+        left: 0;
+        margin-left: 10px;
+        margin-top: -5px;
+        display: inline-flex;
+        &.modal {
+            position: unset;
+        }
+        .keyGuide {
+            // word-break: break-word;
+            // width: 50px;
+            // text-align: left;
+            margin-top: 10px;
+            font-size: 16px;
+            color: black !important;
+        }
+        .box-button {
+            height: 45px;
+            width: 60px;
+            border: 1px rgb(212, 212, 212) solid;
+            text-align: center;
+            padding: 2px;
+            border-radius: 2px;
+            margin: 0 5px;
+            p {
+                color: black !important;
+                &.iconKey {
+                    font-size: 22px;
+                    &.plus {
+                        font-size: 30px;
+                    }
+                }
+                &.textKey {
+                    font-size: 10px;
+                    margin-top: -5px;
+                }
+            }
+        }
+    }
+}
+
+.actionsLeftHelperKey {
+    padding-top: 15px;
+    text-align: left !important;
+}

@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'color';
+@import 'font';
+@import 'config';
+@import 'button';
+@import 'share';
+@import 'card';
+
+// Fullcalendar
+@import '~@fullcalendar/core/main.css';
+@import '~@fullcalendar/daygrid/main.css';
+@import '~@fullcalendar/timegrid/main.css';
+@import '~@fullcalendar/timeline/main.css';
+@import '~@fullcalendar/resource-timeline/main.css';
+
+// Input Html
+@import '~react-draft-wysiwyg/dist/react-draft-wysiwyg.css';
+
+//Loadable
+@import './Loadable/loadableRoute.scss';
+@import './Loadable/loadableController.scss';
+
+// Share
+@import './share/switchLanguage.scss';
+@import './share/errorBoundary.scss';
+@import './share/header.scss';
+@import './share/modal/errorModal.scss';
+@import './share/modal/actionModal.scss';
+@import './share/inputForm.scss';
+@import './share/popupUser.scss';
+@import './share/fullCalendar.scss';
+@import './share/customTable.scss';
+@import './share/helperKeypad.scss';
+
+// Layout
+@import './layout/layoutWithSidebar.scss';
+@import './layout/layoutBlank.scss';
+@import './layout/layoutMaster.scss';
+@import './layout/menuData.scss';
+@import './layout/layoutDisplay.scss';
+@import './layout/layoutPD.scss';
+
+// Features
+// Auth
+@import './auth/login.scss';
+@import './auth/loginForm.scss';
+//Setting
+@import './setting/itemSettingBox.scss';
+@import './setting/itemMailContentBox.scss';
+
+//Report
+@import './report/reportForm.scss';
+
+//drawing
+@import './drawing/search.scss';
+
+// home
+@import './home/home.scss';
+
+// info
+@import './info/info.scss';
+
+// master
+@import './master/home.scss';
+@import './master/mainList.scss';
+
+// sell
+@import './sell/sellForm.scss';
+@import './sell/search.scss';
+
+// user
+@import './user/user.scss';
+
+// transfer
+@import './transfer/transfer.scss';
+
+// TableTask
+@import './tabletask/tabletask.scss';
+
+//PD
+// @import './pd/navBarPD.scss';
+
+// Navbar
+@import './navBar/navBarDomain.scss';
+
+// Domain
+@import './login/login.scss';
+@import './domain/domainManage.scss';
+@import './domain/formDomain.scss';
+@import './domain/amth.scss';
+
+//form
+@import './form/from.scss';
+@import './guidedline/guideLine.scss';
+
+//new theme
+@import './newtheme/_button.scss';
+@import './newtheme/_colors.scss';
+@import './newtheme/_share.scss';

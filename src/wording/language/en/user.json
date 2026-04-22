@@ -1,0 +1,23 @@
+{
+    "userProfile": {
+        "firstNameTh": "Firstname (Thai)",
+        "lastNameTh": "Lastname (Thai)",
+        "firstNameEn": "Firstname (English)",
+        "lastNameEn": "Lastname (English)",
+        "nickname": "Nickname",
+        "gender": "Gender",
+        "teltphone": "Telephone",
+        "ext": "ext",
+        "phoneNumber": "Phone number",
+        "mobile": "Mobile number",
+        "dateOfBirth": "Date of birth",
+        "profileTitle": "profile title",
+        "showMobile": "Show mobile phone",
+        "updateProfileDate": "Update date",
+        "dayWorking": "Working"
+    },
+    "userList" : {
+        "empId" : "Emp ID",
+        "total" : "Users"
+    }
+}

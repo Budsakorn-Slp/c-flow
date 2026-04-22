@@ -1,0 +1,17 @@
+{
+    "setting": {
+        "buttonChange": "Change Setting",
+        "buttonSaveChange": "Save Change",
+        "buttonCancel": "Cancel Change",
+        "allowDomainName": "Allow Domain Name",
+        "axDatabaseName": "AX Database Name",
+        "drawingPrefix": "Drawing Prefix",
+        "isEnableSinginWithO365": "Enabled Signin with o365",
+        "serviceToken": "Service Token",
+        "allowDomainNameError": "กรุณาระบุ, Allow Domain Name",
+        "axDatabaseNameError": "กรุณาระบุ, AX Database Name",
+        "drawingPrefixError": "กรุณาระบุ, Drawing Prefix",
+        "serviceTokenError": "กรุณาระบุ, Service Token",
+        "title": "Setting Info"
+    }
+}

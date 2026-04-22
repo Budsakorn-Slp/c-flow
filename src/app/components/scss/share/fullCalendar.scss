@@ -1,0 +1,31 @@
+.outOfRang {
+}
+
+.holiday {
+  background: rgb(241, 241, 241);
+}
+
+.speciaoHliday {
+  background: #e85e6c;
+}
+
+.fc-time-area .fc-rows td > div {
+  height: 100px !important;
+}
+
+.fc-highlightSelect {
+  background-color: $colorCalendarSelect;
+  height: 99px !important;
+  margin-top: 1px !important;
+  margin-left: 1px !important;
+}
+.fc-eventCustom {
+  background-color: $colorCalendarEvent;
+  border: 1px solid #fff;
+  // height: 99px !important;
+  // margin-top: 1px !important;
+  // margin-left: 1px !important;
+}
+.fc-holiday {
+  background-color: $colorCalendarHoliday;
+}

@@ -1,0 +1,18 @@
+.module.info {
+    padding: 3rem;
+    .subject {
+        font-size: 16px;
+        text-decoration: underline;
+    }
+    .content {
+        line-height: 26px;
+        padding: 20px 0px;
+        ol.ui.list li {
+            padding-bottom: 10px;
+            font-size: 15px;
+        }
+    }
+    .marginBottom20 {
+        margin-bottom: 20px;
+    }
+}

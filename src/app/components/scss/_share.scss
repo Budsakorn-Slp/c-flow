@@ -1,0 +1,1015 @@
+//***
+body,
+a,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.ui.input,
+.ui.form,
+.ui.form textarea,
+.ui.input input,
+.ui.checkbox,
+.ui.dropdown,
+button,
+div,
+span,
+.ui.form .field > label,
+.ui[class*="left icon"].input > input,
+.ui.steps .step .title {
+    font-family: "IBM" !important;
+}
+
+body {
+    background-color: $bgMaster;
+}
+
+p {
+    margin: 0;
+}
+
+p {
+    color: $gray1;
+}
+
+.ui.checkbox,
+.ui.checkbox label,
+.ui.input,
+.ui.form,
+.ui.form textarea,
+.ui.input input,
+.ui.dropdown {
+    color: $gray1 !important;
+}
+
+.ui.input,
+.ui.checkbox,
+.ui.dropdown,
+.ui.form,
+.text {
+    @extend .fontBodyImportant;
+}
+.ui.button,
+p {
+    @extend .fontBody;
+}
+button {
+    // color: #fff;
+    // font-size: 1.5rem !important;
+    // line-height: 2rem /* 32px */;
+    // transition: 0.2s ease-in-out 0s;
+    // border-radius: 0.5rem /* 8px */;
+    // padding-left: 1.5rem /* 24px */;
+    // padding-right: 1.5rem /* 24px */;
+    // padding-top: 1rem /* 16px */;
+    // padding-bottom: 1rem /* 16px */;
+    // min-width: 100px;
+
+    // -webkit-animation-duration: 1s;
+    // animation-duration: 1s;
+    // -webkit-animation-fill-mode: both;
+    // animation-fill-mode: both;
+    // -webkit-animation-timing-function: ease-in-out;
+    // animation-timing-function: ease-in-out;
+    // animation-iteration-count: infinite;
+    // -webkit-animation-iteration-count: infinite;
+    // &:hover {
+    //     cursor: pointer !important;
+    //     // transform: scale(1.1) !important;
+    //     animation-name: bounce;
+    //     -moz-animation-name: bounce;
+    //     z-index: 999;
+    // }
+}
+@keyframes crescendo {
+    0% {
+        transform: scale(0.8);
+    }
+    100% {
+        transform: scale(1.5);
+    }
+}
+@keyframes bounce {
+    0%,
+    100%,
+    20%,
+    50%,
+    80% {
+        -webkit-transform: translateY(0);
+        -ms-transform: translateY(0);
+        transform: translateY(0);
+    }
+    40% {
+        -webkit-transform: translateY(-10px);
+        -ms-transform: translateY(-10px);
+        transform: translateY(-10px);
+    }
+    60% {
+        -webkit-transform: translateY(-5px);
+        -ms-transform: translateY(-5px);
+        transform: translateY(-5px);
+    }
+}
+.gridNoPaddingMargin {
+    padding: 0 !important;
+    margin: 0 !important;
+    > .column {
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    > .row {
+        padding: 0 !important;
+        margin: 0 !important;
+        > .column {
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+    }
+}
+
+.gridNogMargin {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.gridColumnNoPaddingTB {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.contentHeightMax {
+    height: 100%;
+}
+
+.scrollListFormBox {
+    height: 140px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    // border: $sizeBorderBox solid $colorBorderBox;
+    padding: 1rem;
+    // border-radius: $sizeBorderRadius;
+    background-color: $primary;
+}
+
+.boxDatePicker {
+    width: 200px;
+    &.fluid {
+        width: 100%;
+    }
+}
+
+.listSelectAll {
+    padding-bottom: 0.42857143em;
+    padding-top: 0.42857143em;
+    background-color: #fff;
+}
+
+.iWAAXb {
+    padding: 0 25px 0 10px !important;
+}
+
+.ui.dimmer {
+    z-index: 2000 !important;
+    position: fixed !important;
+}
+
+.iconMenuRowTable {
+    cursor: pointer;
+}
+
+.boxHeaderPage {
+    // margin-top: 1rem;
+    p {
+        @extend .fontHeaderPage;
+        font-weight: bold;
+    }
+}
+
+.noselect {
+    -webkit-touch-callout: none !important;
+    /* iOS Safari */
+    -webkit-user-select: none !important;
+    /* Safari */
+    -khtml-user-select: none !important;
+    /* Konqueror HTML */
+    -moz-user-select: none !important;
+    /* Firefox */
+    -ms-user-select: none !important;
+    /* Internet Explorer/Edge */
+    user-select: none !important;
+    /* Non-prefixed version, currently
+supported by Chrome and Opera */
+}
+
+.customContainer {
+    /* Mobile*/
+    @media only screen and (max-width: 767px) {
+        padding-left: 10px;
+        padding-right: 10px;
+
+        .boxHeader.desktop {
+            display: none;
+        }
+        .boxBody .boxContent {
+            padding-top: 50px;
+        }
+        .module.transfer {
+            .desktop {
+                display: none;
+            }
+        }
+    }
+
+    /* Tablet*/
+    @media only screen and (min-width: 768px) and (max-width: 991px) {
+        padding-left: 30px;
+        padding-right: 30px;
+        .boxHeader.desktop {
+            display: none;
+        }
+        .module.transfer {
+            .mobileSize {
+                display: none;
+            }
+        }
+    }
+
+    /* Computer*/
+    @media only screen and (min-width: 992px) and (max-width: 1199px) {
+        padding-left: 60px;
+        padding-right: 30px;
+        .boxHeader.mobile {
+            display: none;
+        }
+        .module.transfer {
+            .mobileSize {
+                display: none;
+            }
+        }
+    }
+
+    /* Large Screen*/
+    @media only screen and (min-width: 1200px) and (max-width: 1919px) {
+        padding-left: 100px;
+        padding-right: 60px;
+        .boxHeader.mobile {
+            display: none;
+        }
+        .module.transfer {
+            .mobileSize {
+                display: none;
+            }
+        }
+    }
+
+    /* Widescreen  */
+    @media only screen and (min-width: 1920px) {
+        padding-left: 150px;
+        padding-right: 60px;
+        .boxHeader.mobile {
+            display: none;
+        }
+        .module.transfer {
+            .mobileSize {
+                display: none;
+            }
+        }
+    }
+}
+
+.scrollListFormBox {
+    height: 200px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border: $sizeBorderBox solid $gray3;
+    border-radius: 0.285714rem;
+    background-color: #fff;
+    padding: 10px;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+.div-flex {
+    display: flex;
+}
+p.white-space {
+    white-space: normal;
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 16px;
+}
+p.textDetailModal {
+    color: rgba(0, 0, 0, 0.87);
+    font-size: 16px;
+}
+b.textSubjectModal {
+    font-size: 16px;
+    color: #2c75b7;
+}
+
+/* Tooltip container */
+.tooltip {
+    position: relative;
+    display: inline-block;
+}
+
+/* Tooltip text */
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 120px;
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 6px;
+
+    /* Position the tooltip text - see examples below! */
+    position: absolute;
+    z-index: 1;
+}
+
+/* Show the tooltip text when you mouse over the tooltip container */
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+}
+.MuiTypography-body1 {
+    font-size: 1.5rem !important; /// month-year
+}
+.MuiTypography-body2 {
+    font-size: 1.25rem !important; //// date(1-31)
+}
+.MuiTypography-caption {
+    font-size: 1.2rem !important; /// day
+}
+.MuiTypography-subtitle1 {
+    font-size: 2rem !important; /// year
+}
+.MuiButton-root {
+    font-size: 1.25rem !important; // button
+}
+.MuiPickersModal-dialogRoot {
+    width: 370px !important;
+}
+.MuiPickersBasePicker-pickerView {
+    min-width: 370px !important;
+    width: 370px;
+}
+.flagMenu.active {
+    width: 30px;
+    opacity: 1;
+    cursor: pointer;
+}
+.flagMenu {
+    opacity: 0.5;
+    width: 30px;
+    cursor: pointer;
+}
+.paddingLeft5 {
+    padding-left: 5px;
+}
+.padding10 {
+    padding: 10px;
+}
+.padding15 {
+    padding: 15px;
+}
+.padding20 {
+    padding: 20px;
+}
+.marginLeft5 {
+    margin-left: 5px;
+}
+.marginLeft10 {
+    margin-left: 10px;
+}
+.margin10 {
+    margin: 10px;
+}
+.ui.steps {
+    border: none;
+}
+.kQuRQn {
+    overflow-x: unset !important;
+    overflow-y: unset !important;
+}
+.iBMnVw {
+    cursor: pointer;
+}
+.eRFaRs {
+    overflow-y: unset !important;
+}
+.ui.steps .step,
+.ui.steps .step:first-child,
+.ui.steps .step:last-child {
+    // border-radius: 50%;
+    // width: 50px;
+    // height: 50px;
+    border-radius: 5px;
+    min-width: 100px;
+    height: 50px;
+    background-color: $gray2;
+    color: $gray1;
+    @extend .fontStep;
+}
+.ui.steps .step:after {
+    display: none !important;
+}
+.stepLine {
+    // width: 10px;
+    // height: 2px;
+    // background-color: $primary;
+    // margin-top: 25px;
+}
+.ui.steps .step.active,
+.ui.steps .step.active:hover {
+    background-color: $primary !important;
+}
+.ui.steps .step.active .title,
+.ui.steps .step.active .title:hover {
+    color: $gray2 !important;
+}
+.ui.steps a.step:hover {
+    background-color: $gray2 !important;
+}
+.ui.form .disabled.field,
+.ui.form .disabled.fields .field,
+.ui.form .field :disabled,
+.ui.form .field.disabled > label,
+.ui.form .fields.disabled > label {
+    opacity: 1;
+    cursor: not-allowed;
+}
+.ui.form .field > label {
+    min-height: 20px;
+}
+.textOverflow {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+:disabled {
+    cursor: not-allowed !important;
+    background: #f1f2f2;
+    outline: none;
+    border: none;
+}
+.ui.menu {
+    background-color: $bgMaster;
+}
+.ui.form .field > .selection.dropdown {
+    min-width: 100%;
+}
+.ui.selection.active.dropdown .menu {
+    width: 150px;
+}
+.ui.dropdown > .text,
+.fontBodyImportant,
+.ui.input,
+.ui.checkbox,
+.ui.dropdown,
+.ui.form,
+.text {
+    font-size: 16px !important;
+    // width: 100%;
+    color: black;
+    font-weight: 500;
+}
+.ui.input.error > input {
+    background-color: #fff6f6;
+    border-color: #e0b4b4;
+    color: #9f3a38;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+.ui.form .field .ui.input input,
+.ui.form .fields .field .ui.input input {
+    padding: 5px !important;
+    font-weight: 200;
+
+    // background-color: pink;
+}
+
+.MuiTableSortLabel-root {
+    font-size: 16px;
+    padding: 5px 0px !important;
+    font-weight: 800;
+}
+.MuiTableRow-head,
+.MuiTableRow-root,
+.MuiTableRow-hover {
+    padding: 15px;
+}
+.MuiTableCell-paddingNone {
+    padding: inherit !important;
+}
+.MuiTableCell-root,
+.MuiTablePagination-select {
+    font-size: 16px !important;
+    font-weight: 300 !important;
+}
+.footer {
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    padding: 20px 10px;
+    text-align: right;
+    background-color: $bgMaster;
+    width: 100vw;
+}
+.footer.center {
+    text-align: center;
+}
+.footer.mobile {
+    // position: fixed;
+    // bottom: 0;
+    // right: 0;
+    padding: 10px 10px;
+    // text-align: right;
+    // background-color: $bgMaster;
+    // width: 100vw;
+}
+.ui.form .field .ui.input,
+.ui.form .fields .field .ui.input,
+.ui.form .wide.field .ui.input {
+    height: 40px;
+}
+.ui.steps .step .title {
+    font-size: 16px;
+}
+.ui.disabled.input,
+.ui.input:not(.disabled) input[disabled] {
+    opacity: 0.7;
+}
+.ui.disabled.input > input,
+.ui.input:not(.disabled) input[disabled],
+.ui.disabled.dropdown {
+    background-color: #dadada;
+    color: #5a5a5a !important;
+    .ui.dropdown > .text {
+        background-color: #dadada;
+        color: #5a5a5a !important;
+    }
+}
+.ui.form .inline.fields {
+    margin: 0;
+}
+.ui.table {
+    border: none;
+}
+.ui.table thead {
+    width: 100%;
+}
+
+.ui.sortable.table thead th {
+    font-size: 19px;
+    text-align: center;
+    font-weight: 700;
+    background-color: #e4e4e4;
+}
+.ui.celled.table tr td,
+.ui.celled.table tr th {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+table tbody tr:nth-child(even) {
+    // background: #f7f5f5;
+}
+
+.ui.sortable.table thead th.noSort:hover {
+    background: #f7f7f7;
+    color: inherit;
+    cursor: inherit;
+}
+.cursorPointer {
+    cursor: pointer;
+}
+.marginBottom10 {
+    margin-bottom: 10px !important;
+}
+.width100 {
+    width: 100% !important;
+}
+.homePage {
+    width: 100%;
+    display: flex !important;
+    justify-content: center;
+    align-items: center !important;
+    margin-top: 35vh !important;
+    text-align: center;
+}
+.pageNotFound {
+    img.ui.image {
+        display: inline-flex;
+        width: 250px;
+    }
+    h1 {
+        font-size: 26px;
+    }
+    .char404 {
+        font-size: 36px;
+        color: #ff2d2d;
+    }
+}
+
+@media all {
+    .page-break {
+        display: none;
+    }
+}
+
+@media print {
+    html,
+    body {
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+@media print {
+    .page-break {
+        // margin-top: 1rem;
+        // display: block;
+        page-break-before: always;
+    }
+}
+.menu-height {
+    height: 100%;
+    max-height: calc(100vh - 200px);
+}
+.annoubementAlertNew {
+    animation-name: newAnnounce;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    background: red;
+    color: white;
+}
+@keyframes newAnnounce {
+    0% {
+        background: red;
+    }
+    25% {
+        background: yellow;
+    }
+    75% {
+        background: red;
+    }
+    100% {
+        background: yellow;
+    }
+}
+.component-class {
+    height: calc(100vh - 100px);
+    overflow-y: auto;
+    // background: #f9f9f9;
+    // background: #d0d0d0bd;
+}
+:disabled {
+    cursor: not-allowed !important;
+}
+
+.content-coming-page h2 {
+    color: #fff;
+    font-size: 4em;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+.content-coming-page h2:nth-child(1) {
+    color: transparent;
+    text-transform: uppercase;
+    font-weight: bold;
+    -webkit-text-stroke: 2px #475569;
+}
+
+.content-coming-page h2:nth-child(2) {
+    color: #475569;
+    text-transform: uppercase;
+    font-weight: bold;
+    animation: animateComingPage 4s ease-in-out infinite;
+}
+
+@keyframes animateComingPage {
+    0%,
+    100% {
+        clip-path: polygon(0% 45%, 16% 44%, 33% 50%, 54% 60%, 70% 61%, 84% 59%, 100% 52%, 100% 100%, 0% 100%);
+    }
+
+    50% {
+        clip-path: polygon(0% 60%, 15% 65%, 34% 66%, 51% 62%, 67% 50%, 84% 45%, 100% 46%, 100% 100%, 0% 100%);
+    }
+}
+.detail-coming h3 {
+    color: #475569;
+    font-weight: bold;
+    font-size: 2em;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    display: inline-block;
+    position: relative;
+    -webkit-mask-image: linear-gradient(-75deg, rgba(217, 215, 215, 0.6) 30%, #000 50%, rgba(217, 215, 215, 0.6) 70%);
+    -webkit-mask-size: 200%;
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    from {
+        -webkit-mask-position: 150%;
+    }
+    to {
+        -webkit-mask-position: -50%;
+    }
+}
+.lineStepFlow {
+    height: 100%;
+    position: absolute;
+    overflow: hidden;
+    width: 4px;
+    // transform: rotate(0deg);
+}
+.lineStepFlow::before,
+.lineStepFlow::after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    content: "";
+}
+
+.lineStepFlow:before {
+    content: "";
+    display: block;
+    width: 5px;
+    height: 300px;
+    background: #22c55e;
+    position: absolute;
+    top: -100%;
+    left: 0;
+    animation: animate 5s ease-in-out infinite;
+}
+
+@keyframes animate {
+    0% {
+        top: -100%;
+    }
+    50% {
+        top: 0;
+    }
+    100% {
+        top: 100%;
+    }
+}
+.MuiDialog-root {
+    z-index: 9999 !important;
+}
+.container-logo-wrap {
+    &:hover {
+        .message-box-logo {
+            animation-name: bounceLogo;
+            -moz-animation-name: bounceLogo;
+            -webkit-animation-duration: 1s;
+            animation-duration: 1s;
+            -webkit-animation-fill-mode: both;
+            animation-fill-mode: both;
+            -webkit-animation-timing-function: ease-in-out;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            -webkit-animation-iteration-count: infinite;
+        }
+    }
+}
+.message-box-logo {
+    &:before {
+        content: "";
+        position: absolute;
+        bottom: -4px;
+        border-top: 7px solid #4879ed;
+        left: 0;
+        border-right: 8px solid transparent;
+    }
+}
+@keyframes bounceLogo {
+    0%,
+    100%,
+    20%,
+    50%,
+    80% {
+        -webkit-transform: translateY(0);
+        -ms-transform: translateY(0);
+        transform: translateY(0) scaleY(1);
+    }
+    40% {
+        -webkit-transform: translateY(-10px);
+        -ms-transform: translateY(-10px);
+        transform: translateY(-10px) scaleY(0.7);
+        box-shadow: 3px 4px 7px -1px #4879ed;
+    }
+    60% {
+        -webkit-transform: translateY(-5px);
+        -ms-transform: translateY(-5px);
+        transform: translateY(-5px) scaleY(0.9);
+        box-shadow: 3px 4px 7px -1px #4879ed;
+    }
+}
+
+//date picker
+.react-datepicker {
+    font-size: 1.1em;
+}
+.react-datepicker__header {
+    padding-top: 0.8em;
+}
+.react-datepicker__month {
+    margin: 0.4em 1em;
+}
+.react-datepicker__day-name,
+.react-datepicker__day {
+    width: 1.9em;
+    line-height: 1.9em;
+    margin: 6px !important;
+    font-size: 12px !important;
+}
+.react-datepicker__current-month {
+    font-size: 14px !important;
+}
+.react-datepicker__navigation {
+    top: 1em;
+    line-height: 1.7em;
+    border: 0.45em solid transparent;
+}
+.react-datepicker__navigation--previous {
+    border-right-color: #ccc;
+    left: 1em;
+}
+.react-datepicker__navigation--next {
+    border-left-color: #ccc;
+    right: 1em;
+}
+.react-datepicker-time__caption {
+    font-size: 12px !important;
+}
+.react-datepicker__input-time-container {
+    display: flex !important;
+    align-items: center !important;
+    .react-datepicker-time__input {
+        font-size: 12px !important;
+    }
+}
+
+.headerForm {
+    margin-bottom: 10px !important;
+}
+
+.titleField {
+    &.bold {
+        font-weight: 700;
+        font-size: 14px !important;
+        color: rgba(0, 0, 0, 0.87);
+    }
+}
+
+.ui.form .field > label,
+.ui.checkbox label,
+.ui.checkbox + label {
+    color: #3c4047 !important;
+    font-size: 16px !important;
+}
+input {
+    position: relative;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+    background-position: right;
+    background-size: auto;
+    cursor: pointer;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 2px;
+    top: 0;
+    width: auto;
+    margin: auto 0;
+}
+
+.text-center {
+    text-align: center;
+    &.charLimit {
+        margin-top: 10px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 80px;
+        // font-size: 12pt;
+        font-size: 9pt;
+    }
+}
+
+.collectData {
+    color: green;
+    font-size: 10pt;
+}
+
+.rightButton {
+    text-align: right !important;
+}
+
+.totalUserField {
+    font-size: 14px;
+}
+
+.userManageForm {
+    border-radius: 5px;
+    border: 1px black solid;
+    padding: 10px;
+    .headerSection {
+        border-radius: 5px;
+        border-bottom: 1px black solid;
+    }
+    .bodySection {
+        max-height: 200px;
+        overflow-y: auto;
+    }
+    .header {
+        font-size: 12px;
+        font-weight: bold;
+    }
+    .text {
+        font-size: 8px;
+        font-weight: normal;
+    }
+}
+
+.ui.modal {
+    .close.icon {
+        margin-right: 35px;
+        margin-top: 30px;
+        color: black;
+        font-size: 2em;
+    }
+}
+input[type="file"] {
+    border-radius: 0px !important;
+}
+.opacityGrayBg {
+    background: #bababa29;
+}
+.emailInputLogin {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+}
+.allMenuFlex {
+    width: 100%;
+    flex-wrap: wrap;
+    .iconMenu {
+        // margin: 3px 5px;
+        padding: 5px;
+    }
+    .charLimit {
+    }
+}
+.popup {
+    .content {
+        font-size: 12px !important;
+    }
+}
+.jUzDqZ {
+    background: #afafaf29 !important;
+}
+.rdt_TableRow {
+    &:hover {
+        background: #cacaca29 !important;
+    }
+}
+@media screen and (max-width: 768px) and (max-width: 767px) {
+    .charLimit {
+        font-size: 10px !important;
+        max-width: 40px !important;
+    }
+    .iconMenu {
+        width: 40px !important;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+    }
+    .rdt_TableCol,
+    .rdt_TableCell {
+        min-width: 200px !important;
+    }
+    // .ui.input{
+    //     min-width: 200px;
+    // }
+    // input[type=date] {
+
+    // }
+}
+@media screen and (min-width: 768px)  {
+    .component-class {
+        max-width: 1920px !important;
+        margin: 0 auto;
+    }
+}

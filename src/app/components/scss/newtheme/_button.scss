@@ -1,0 +1,378 @@
+@import "./colors";
+
+@keyframes bounce {
+    0%,
+    100%,
+    20%,
+    50%,
+    80% {
+        -webkit-transform: translateY(0);
+        -ms-transform: translateY(0);
+        transform: translateY(0);
+    }
+    40% {
+        -webkit-transform: translateY(-10px);
+        -ms-transform: translateY(-10px);
+        transform: translateY(-10px);
+    }
+    60% {
+        -webkit-transform: translateY(-5px);
+        -ms-transform: translateY(-5px);
+        transform: translateY(-5px);
+    }
+}
+button.baseBtn {
+    // border-radius: 18px 0px 18px 0px !important;
+    padding: 5px !important;
+    color: $baseColor2;
+    min-width: 120px !important;
+    min-height: 34px !important;
+    box-shadow: 1px 2px 6px #b8b8b8;
+    transition: all 0.12s ease-in-out !important;
+    margin: 2px 6px;
+    outline: 0px solid $textWhite !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    -webkit-animation-duration: 1s;
+    animation-duration: 1s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+    -webkit-animation-timing-function: ease-in-out;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    -webkit-animation-iteration-count: infinite;
+    // &:focus,
+    &:hover {
+        // transform: translateY(-3px) !important;
+        outline: 2px solid $textWhite !important;
+        animation-name: bounce;
+        -moz-animation-name: bounce;
+    }
+    .wrapperIconBtn {
+        background: #fff;
+        border-radius: 100% !important;
+        // border-radius: 18px 18px 18px 0px !important;
+        width: 30px;
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .wrapperContentBtn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 30px;
+        line-height: normal !important;
+    }
+    .MuiButton-label {
+        display: flex !important;
+        flex-direction: row;
+        justify-content: space-between !important;
+
+        // transition: all 10s ease-in-out !important;
+    }
+    .textBtn {
+        margin: 0 14px;
+        font-weight: 600;
+    }
+    .MuiSvgIcon-root {
+        font-size: 20px !important;
+    }
+}
+.btnBlue.baseBtn.right {
+    float: right;
+}
+@-webkit-keyframes show {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+:disabled {
+    cursor: not-allowed !important;
+    background-color: #eaeaea !important;
+    color: #c6c6c6;
+    filter: alpha(opacity=65);
+    box-shadow: none;
+    opacity: 0.65;
+    pointer-events: all !important;
+    transform: translateY(0px) !important;
+    outline: 0px solid $textWhite !important;
+}
+.btnRed {
+    // background: linear-gradient(90deg, $baseColorRedTint 0%, $baseColorRed 35%, $baseColorRedStrong 100%);
+    background: $baseColorRed !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorRedStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorRedStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorRedTint 0%, $baseColorRed 35%, $baseColorRedStrong 100%);
+        background: $baseColorRedStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnGreen {
+    // background: linear-gradient(90deg, $baseColorGreenTint 0%, $baseColorGreen 35%, $baseColorGreenStrong 100%);
+    background: $baseColorGreen !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorGreenStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorGreenStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorGreenTint 0%, $baseColorGreen 35%, $baseColorGreenStrong 100%);
+        background: $baseColorGreenStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnBlue {
+    // background: linear-gradient(90deg, $baseColorBlueTint 0%, $baseColorBlue 35%, $baseColorBlueStrong 100%);
+    background: $baseColorBlue !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorBlueStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorBlueStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorBlueTint 0%, $baseColorBlue 35%, $baseColorBlueStrong 100%);
+        background: $baseColorBlueStrong;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnPurple {
+    background: linear-gradient(90deg, $baseColorPurpleTint 0%, $baseColorPurple 35%, $baseColorPurpleStrong 100%);
+    background: $baseColorPurple !important;
+    // transition: all 1s ease-in-out !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorPurpleStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorPurpleStrong, 0deg);
+        background: $baseColorPurpleStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnYellow {
+    // background: linear-gradient(90deg, $baseColorYellowTint 0%, $baseColorYellow 35%, $baseColorYellowStrong 100%);
+    background: $baseColorYellow 35% !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorYellowStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorYellowStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorYellowTint 0%, $baseColorYellow 35%, $baseColorYellowStrong 100%);
+        background: $baseColorYellowStrong 35% !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnPeach {
+    // background: linear-gradient(90deg, $baseColorPeachTint 0%, $baseColorPeach 35%, $baseColorPeachStrong 100%);
+    background: $baseColorPeach !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorPeachStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorPeachStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorPeachTint 0%, $baseColorPeach 35%, $baseColorPeachStrong 100%);
+        background: $baseColorPeachStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnGray {
+    // background: linear-gradient(90deg, $baseColorGrayTint 0%, $baseColorGray 35%, $baseColorGrayStrong 100%);
+    background: $baseColorGray !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorGrayStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorGrayStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorGrayTint 0%, $baseColorGray 35%, $baseColorGrayStrong 100%);
+        background: $baseColorGrayStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnSky {
+    // background: linear-gradient(90deg, $baseColorSkyTint 0%, $baseColorSky 35%, $baseColorSkyStrong 100%);
+    background: $baseColorSky !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorSkyStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorSkyStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorSkyTint 0%, $baseColorSky 35%, $baseColorSkyStrong 100%);
+        background: $baseColorSkyStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnSoftGreen {
+    // background: linear-gradient(90deg, $baseColorSoftGreenTint 0%, $baseColorSoftGreen 35%, $baseColorSoftGreenStrong 100%);
+    background: $baseColorSoftGreen !important;
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorSoftGreenStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorSoftGreenStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorSoftGreenTint 0%, $baseColorSoftGreen 35%, $baseColorSoftGreenStrong 100%);
+        background: $baseColorSoftGreenStrong !important;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+.btnWhite {
+    background: $baseColorSoftGrayTint !important;
+    // background: linear-gradient(90deg, $baseColorSoftGrayTint 0%, $baseColorSoftGray 35%, $baseColorSoftGrayStrong 100%);
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorSoftGrayStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorSoftGrayStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorSoftGrayTint 0%, $baseColorSoftGray 35%, $baseColorSoftGrayStrong 100%);
+        background: $baseColorSoftGray;
+    }
+}
+.btnOrange {
+    background: $baseColorSoftOrangeTint !important;
+    // background: linear-gradient(90deg, $baseColorSoftOrangeTint 0%, $baseColorSoftOrange 35%, $baseColorSoftOrangeStrong 100%);
+    .wrapperIconBtn {
+        box-shadow: 2px 0px 6px $baseColorSoftOrangeStrong;
+    }
+    &:focus,
+    &:hover {
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorSoftOrangeStrong, 0deg);
+        // background: linear-gradient(360deg, $baseColorSoftOrangeTint 0%, $baseColorSoftOrange 35%, $baseColorSoftOrangeStrong 100%);
+        background: $baseColorSoftOrange;
+        .textBtn {
+            color: $textWhite !important;
+            opacity: 1 !important;
+        }
+    }
+}
+
+.bounceAnim {
+    transition: all 0.12s ease-in-out !important;
+    -webkit-animation-duration: 1s;
+    animation-duration: 1s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+    -webkit-animation-timing-function: ease-in-out;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    -webkit-animation-iteration-count: infinite;
+    &:hover {
+        animation-name: bounce;
+        -moz-animation-name: bounce;
+    }
+}
+
+.btnBackToTop {
+    background: $baseColorBlue !important;
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 100% !important;
+    max-width: 40px !important;
+    min-width: 40px !important;
+    position: absolute !important;
+    bottom: 10px !important;
+    right: 20px !important;
+    transition: all 0.12s ease-in-out !important;
+    display: flex;
+    border: 1px solid $baseColorBlue !important;
+    -webkit-animation-duration: 1s;
+    animation-duration: 1s;
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+    -webkit-animation-timing-function: ease-in-out;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    -webkit-animation-iteration-count: infinite;
+    &:hover {
+        animation-name: bounce;
+        -moz-animation-name: bounce;
+        border: 1px solid #fff !important;
+        box-shadow: 0px 10px 10px -0.4em adjust-hue($baseColorBlueStrong, 0deg);
+        // .MuiButton-label{
+        //     display: flex !important;
+        // }
+        // .textToTopBtn {
+        //     display: inline-block;
+        //     width: 150px !important;
+        //     max-width: 150px !important;
+        //     min-width: 150px !important;
+        // }
+    }
+}
+.textToTopBtn {
+    display: none;
+}
+.logoutWrapper {
+    &:before {
+        left: unset !important;
+        right: 3em !important;
+    }
+}
+.wrapperIconBtnChat {
+    background: #fff;
+    border-radius: 100% !important;
+    // border-radius: 18px 18px 18px 0px !important;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 0px 6px $baseColorSoftGrayStrong;
+}
+@media screen and (max-width: 768px) {
+    .document-button {
+        button.baseBtn {
+            width: 100% !important;
+            display: flex;
+            margin-bottom: 4px;
+            .MuiButton-label {
+                .textBtn {
+                    width: 50%;
+                    display: flex;
+                    justify-content: flex-start;
+                }
+            }
+        }
+    }
+}

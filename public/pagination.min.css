@@ -1,0 +1,77 @@
+.current-page {
+  font-size: 1.5rem;
+  vertical-align: middle;
+}
+
+.country-card-container {
+  height: 60px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.country-name {
+  font-size: 0.9rem;
+}
+
+.country-region {
+  font-size: 0.7rem;
+}
+
+.page-link {
+  cursor: pointer;
+}
+.country-page,
+.country-name,
+.country-region {
+  line-height: 1;
+}
+
+ul.pagination {
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  display: block;
+  padding: 1rem;
+}
+
+ul.pagination li {
+  display: inline-block;
+}
+
+ul.pagination li.page-item.active a.page-link {
+  color: #445565 !important;
+  background-color: #e3e7eb !important;
+  border-color: #ced4da !important;
+}
+
+ul.pagination a.page-link {
+  padding: 0.75rem 1rem;
+  min-width: 3.5rem;
+  text-align: center;
+  box-shadow: none !important;
+  border-color: #ced4da !important;
+  color: #6b88a4;
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+ul.pagination a.page-link:hover {
+  background-color: #f4f4f4;
+}
+
+.row-align {
+  text-align: center;
+}
+
+.row-custom {
+  text-align: center;
+  position: relative;
+}
+
+.row-number {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: inline-block;
+}

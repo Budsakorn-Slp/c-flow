@@ -1,0 +1,176 @@
+.containerLogin {
+    .textHeader {
+        display: flex;
+        justify-content: center;
+        .textHeaderCig {
+            font-size: 68px;
+            font-weight: bold;
+            // margin-right: 10px;
+            width: 175px;
+            color: #f4caba;
+        }
+        .textHeaderHub {
+            color: #fffdfc;
+            width: 150px;
+            // margin-left: 15px;
+            font-size: 68px;
+            font-weight: bold;
+        }
+    }
+}
+.module.loginPD {
+    text-align: center;
+    margin: 20px;
+    margin-top: -50px;
+    padding: 38px 38px 24px;
+    border-radius: 8px;
+    background-image: linear-gradient(-90deg, #fffdfc 50.1%, #f4caba 50%), linear-gradient(-90deg, #fffdfc 50.1%, #f4caba 50%);
+    border-left: 6px solid #f4caba;
+    border-right: 6px solid #fffdfc;
+    background-size: 100% 6px;
+    &.withborder {
+        padding: 10px 0 20px;
+        // background-color: #fff;
+        background-position: 0 0, 0 100%;
+        background-repeat: no-repeat;
+        margin-top: 10px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        margin: auto;
+        width: 50%;
+        display: flex;
+    }
+    .signWithContainer {
+        display: flex;
+        flex-direction: column;
+        color: #fffdfc;
+        font-size: 16px;
+        font-weight: bold;
+        padding: 12px;
+        width: 50%;
+        .wayToSignin {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+        }
+    }
+    .backendInputContainer {
+        display: flex;
+        flex-direction: column;
+        padding: 12px;
+        input {
+            border-radius: 8px;
+        }
+        input:focus,
+        input:active,
+        input:hover {
+            // border-color: #f4caba !important;
+        }
+        .loginButton {
+            // padding-top: 30px;
+            background-color: #f4caba;
+            border-color: #f4caba;
+            color: #fffdfc;
+        }
+    }
+    .textContainer {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #f4caba;
+        font-size: 16px;
+        font-weight: bold;
+    }
+    .btnContainer {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .ui.orange.button {
+        }
+    }
+    .logoImage {
+        img {
+            width: 45rem;
+            margin: 0;
+            display: inline-flex;
+        }
+    }
+
+    .headerText {
+        font-size: 2.5rem;
+        font-weight: bolder;
+        padding-bottom: 4vh;
+    }
+
+    .wrapperReset {
+        display: flex;
+        justify-content: end;
+
+        .resetText {
+            text-align: right;
+            opacity: 0.5 !important;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+    }
+
+    .signInText {
+        font-size: 1.2rem;
+        font-weight: bold;
+        padding-bottom: 1vh;
+    }
+}
+input {
+    border-radius: 8px;
+    font-size: 14px;
+}
+input:focus,
+input:active,
+input:hover {
+    border-color: #0891B2;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .module.loginPD {
+        &.withborder {
+            width: 90%;
+        }
+    }
+}
+@media only screen and (min-width: 0px) and (max-width: 767px) {
+    .module.loginPD {
+        &.withborder {
+            width: 90%;
+            flex-direction: column;
+            align-items: center;
+        }
+        span {
+            color: #fffdfc;
+            background: #f4caba;
+            width: fit-content;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        .officeLogin {
+            width: 100%;
+            margin-top: 6px;
+        }
+        .signWithContainer {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    .backendInputContainer {
+        .loginButton {
+            border: 2px solid #ffff;
+            border-color: #fff !important;
+            background-color: #f3ad93;
+        }
+    }
+}

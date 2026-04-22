@@ -1,0 +1,880 @@
+.btn {
+    @extend .fontBody;
+    font-weight: bold !important;
+    min-width: 100px;
+}
+
+.btnPicker > .ui.basic.button,
+.btnPicker > .ui.basic.button:hover,
+.btnPicker > .ui.basic.button:active {
+    background-color: inherit !important;
+    border: none;
+    box-shadow: none !important;
+}
+
+.ui.button.btnLogin {
+    background-color: #000; //$masterButtonColor;
+    color: #e0e0e0;
+    margin: 0;
+    width: 9rem;
+    height: 9rem;
+    font-size: 35px;
+    margin-top: 7rem;
+    cursor: pointer;
+}
+
+.ui.button.btnAdd {
+    padding: 0px;
+    //margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonColor;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnAddMinus {
+    padding: 0px;
+    //margin: 0;
+    width: 30px;
+    height: 30px;
+    color: #0f1a28; //$gray2;
+    background-color: rgba(0, 0, 0, 0);
+    //$masterButtonColor;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+    }
+}
+
+.ui.button.btnAddMinus.disable {
+    color: #ababab;
+}
+
+.ui.button.btnConfirm {
+    padding: 0px;
+    //margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterGreen;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnAddBlueText,
+.btnAddBlueText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 40px;
+    border-radius: 20px;
+    color: $gray2;
+    background-color: $masterButtonAddItemColor;
+    font-size: 16px;
+    min-width: 100px;
+    margin-left: 5px;
+}
+
+.ui.button.btnAddText,
+.btnAddText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonColor;
+    font-size: 13px;
+    min-width: 100px;
+    margin-left: 5px !important;
+}
+
+.btnAddText.transfer {
+    background-color: $slaveButtonColor;
+    min-width: 100px;
+    height: 50px !important;
+    width: 100%;
+}
+
+.btnAddTextInvert.transfer {
+    background-color: $slaveButtonColor;
+    min-width: 100px;
+    height: 50px !important;
+    width: 100%;
+}
+
+.ui.button.btnAddTextInvert,
+.btnAddTextInvert {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $masterButtonColor;
+    background-color: $gray2;
+    font-size: 13px;
+    min-width: 100px;
+    margin-left: 5px;
+
+    &.marginLeft5 {
+        margin-left: 5px !important;
+    }
+
+    &.reportSize {
+        height: 100px;
+        min-width: 300px;
+        font-size: 20px;
+
+        &:focus {
+            // background-color: red;
+            -webkit-box-shadow: 0px 0px 6px 5px rgba(255, 0, 0, 0.9);
+            box-shadow: 0px 0px 6px 5px rgba(255, 0, 0, 0.9);
+        }
+    }
+}
+
+.ui.button.btnEditBlueText,
+.btnEditBlueText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $primary2;
+    background-color: $masterButtonAddItemColor;
+    font-size: 13px;
+    min-width: 100px;
+    margin-left: 5px;
+}
+
+.ui.button.btnSubmitItemText,
+.btnSubmitItemText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonSubmitItemColor;
+    font-size: 13px;
+    min-width: 100px;
+    margin-left: 5px;
+}
+
+.ui.button.btnCancelText,
+.btnCancelText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonDeleteColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+
+    &.marginLeft5 {
+        margin-left: 5px !important;
+    }
+
+    &.reportSize {
+        height: 100px;
+        min-width: 300px;
+        font-size: 20px;
+    }
+}
+
+.ui.button.btnCancelEditText,
+.btnCancelEditText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $primary;
+    background-color: $gray2;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnCancelTextInvert,
+.btnCancelTextInvert {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $masterButtonDeleteColor;
+    background-color: $primary2;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+    border-color: $masterButtonDeleteColor;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.ui.button.btnUpdate,
+.btnUpdate {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $secondary;
+    background-color: $primary2;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+    border-color: $gray2;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.ui.button.btnAddItemText,
+.btnAddItemText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonAddItemColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnValidateText,
+.btnValidateText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonValidateColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnGencodeText,
+.btnGencodeText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonGencodeColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnEditText,
+.btnEditText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonEditItemColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+
+    &.reportSize {
+        height: 100px;
+        min-width: 300px;
+        font-size: 20px;
+
+        &:focus {
+            // background-color: red;
+            -webkit-box-shadow: 0px 0px 6px 5px rgba(255, 0, 0, 0.9);
+            box-shadow: 0px 0px 6px 5px rgba(255, 0, 0, 0.9);
+        }
+    }
+}
+
+.ui.button.btnEditYellowText,
+.btnEditYellowText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $primary;
+    background-color: $masterButtonEditColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnApproveText,
+.btnApproveText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonGencodeColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnBackText,
+.btnBackText {
+    padding: 0px 15px;
+    margin: 0;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonBackColor;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+}
+
+.ui.button.btnView {
+    padding: 0px;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $primary;
+
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $primary;
+    }
+    &.marginLeft {
+        margin-left: 5px;
+    }
+    &.marginRight {
+        margin-right: 5px;
+    }
+}
+
+.ui.button.btnSearch {
+    padding: 0px;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonColor;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnSearchInvert {
+    padding: 0px;
+    margin: 0;
+    width: 40px;
+    height: 40px;
+    color: $masterButtonColor;
+    background-color: $gray2;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnReloadData {
+    padding: 0px;
+    margin: 0;
+    width: 40px;
+    height: 40px;
+    color: #1b2c5721;
+    background-color: #e0e0e03d;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnUploadFile,
+.btnUploadFile {
+    padding: 0px 15px;
+    margin: 0;
+    height: 49px;
+    /* color: #e0e0e0; */
+    background-color: #ffffff;
+    font-size: 13px;
+    margin-left: 5px;
+    min-width: 100px;
+    /* margin-bottom: 10px; */
+    /* line-height: 8px; */
+    border: solid 1px;
+    /* border-radius: 10px; */
+    border-color: #dededf;
+}
+
+.ui.button.btnDeleteFile {
+    padding: 0px;
+    margin: 0;
+    width: 20px;
+    height: 20px;
+    color: $masterRed;
+    background: rgba(255, 255, 255, 0);
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnDownloadFile {
+    padding: 0px;
+    margin: 0;
+    width: 20px;
+    height: 20px;
+    color: $masterButtonColor;
+    background: rgba(255, 255, 255, 0);
+    font-size: 18px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.addNewItem {
+    /* margin-left: 1.2vw; */
+    font-size: 3rem;
+    /* width: 1vh; */
+    height: 1vh;
+    background: url(/assets/images/btn_add.png);
+    /* background-size: 45%; */
+    background-repeat: no-repeat;
+    background-size: contain;
+    /* padding-inline: 30px; */
+    padding-left: 1vh;
+}
+
+.ui.button.btnEdit {
+    padding: 0px;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonEditColor;
+    font-size: 13px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+
+    margin-left: 5px;
+}
+
+.ui.button.btnDelete {
+    padding: 0px;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterButtonDeleteColor;
+    font-size: 13px;
+    margin-left: 5px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnConfirm {
+    padding: 0px;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    color: $gray2;
+    background-color: $masterGreen;
+    font-size: 13px;
+    margin-left: 5px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.ui.button.btnActionModal {
+    padding: 0px;
+    margin: 0;
+    width: 30px;
+    height: 30px;
+    color: #000;
+    background-color: unset;
+    font-size: 13px;
+    margin-left: 5px;
+
+    .i.icon,
+    i.icons {
+        padding-right: 2px !important;
+        color: $gray2;
+    }
+}
+
+.iconBtnConfirm {
+    padding: 0px;
+    margin: 0 !important;
+    width: 30px !important;
+    height: 30px !important;
+    color: #e0e0e0;
+    background-color: #0b6ddd;
+    font-size: 13px !important;
+    border-radius: 3px;
+    padding-top: 7.5px;
+}
+
+.btnIcon,
+.ui.circular.btnIcon {
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+    padding: 0 !important;
+    padding-right: 2px !important;
+
+    .ui.circular.button > .icon {
+        padding-right: 2px !important;
+        margin-top: 5px !important;
+    }
+
+    i.icon:hover {
+        background-color: inherit !important;
+        color: inherit !important;
+        border: inherit !important;
+    }
+}
+
+.ui.circular.btnIcon > .icon {
+    font-size: 20px;
+    padding-top: 5px;
+    padding-right: 2px !important;
+}
+
+.ui.button.btnDisplay {
+    height: 23vh;
+    width: 23vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ui.button.btnDisplay.login {
+    background: url("/assets/images/icon_card.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.ui.button.btnDisplay.loginFail {
+    background: url("/assets/images/icon_card_fail.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.ui.button.btnDisplay.loginAdmin {
+    background: url("/assets/images/button/btn_card_admin.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.ui.button.btnDisplay.btnStart {
+    background: url("/assets/images/button/btn_start.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnStart.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnStart.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnResume {
+    background: url("/assets/images/button/btn_resume.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnResume.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnResume.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnLogout {
+    background: url("/assets/images/button/btn_logout.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnLogout.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnLogout.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnStop {
+    background: url("/assets/images/button/btn_stop.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnStop.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnStop.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnPause {
+    background: url("/assets/images/button/btn_pause.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnPause.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnPause.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnFinish {
+    background: url("/assets/images/button/btn_finish.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnFinish.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnFinish.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnCheckInOut {
+    background: url("/assets/images/button/btn_checkInOut.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnCheckInOut.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnCheckInOut.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnHelp {
+    background: url("/assets/images/button/btn_help.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnHelp.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnHelp.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnEnter {
+    background: url("/assets/images/button/btn_confirm.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnEnter.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnEnter.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnBackDisplay {
+    background: url("/assets/images/button/btn_back.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnBackDisplay.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnBackDisplay.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnArrowUp {
+    background: url("/assets/images/button/btn_arrow_up.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnArrowUp.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnArrowUp.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnArrowDown {
+    background: url("/assets/images/button/btn_arrow_down.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnArrowDown.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnArrowDown.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnSettings {
+    background: url("/assets/images/button/btn_settings.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnSettings.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnSettings.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnDeleteData {
+    background: url("/assets/images/button/btn_delete.png");
+    background-size: 100%;
+}
+
+.ui.button.btnDisplay.btnDeleteData.medium {
+    height: 16vh;
+    width: 16vh;
+}
+
+.ui.button.btnDisplay.btnDeleteData.small {
+    height: 7vh;
+    width: 7vh;
+}
+
+.ui.button.btnDisplay.btnMenuSelect {
+    /* border-radius: 2vh; */
+    width: 77vw;
+    /* padding: 1vh; */
+    /* margin: 0.3vh; */
+    margin-bottom: 1.5vh;
+    font-size: 3.7em; //4.5em;
+    height: 12.5vh;
+    background-color: white;
+
+    &:focus {
+        border-radius: unset !important;
+        color: $primary !important;
+        background-color: #ff0048;
+    }
+}
+
+.ui.button.btnAddText,
+.btnAddText {
+    padding: 0px 30px;
+    margin: 0;
+    height: 40px;
+    color: #272727;
+    background-color: #f2711c;
+    font-size: 13px;
+    min-width: 100px;
+    margin-left: 5px;
+}
+
+.ui.button.btnAddUpdate,
+.btnAddUpdate {
+    padding: 9px;
+    height: 41px;
+    color: #272727;
+    background-color: #f2711c;
+    font-size: 18px;
+    min-width: 75px;
+    margin: auto;
+}
+
+.ui.button.btnAddView,
+.btnAddView {
+    padding: 9px;
+    height: 41px;
+    color: #272727;
+    background-color: #f2711c;
+    font-size: 18px;
+    min-width: 75px;
+    margin: auto;
+}
+.baseBtn {
+    display: flex;
+    justify-content: flex-end;
+    button {
+        padding: 4px !important;
+        font-size: 12px !important;
+        background: #0891b2 !important;
+        color: #fff !important;
+        &:hover {
+            color: #fff !important;
+            background: #067692 !important;
+        }
+    }
+
+    .segment {
+        margin-bottom: 0px;
+        background: transparent;
+        border-radius: 4px;
+        border: 2px solid #fff;
+        margin-right: 10px;
+        .ui.toggle.checkbox input:checked ~ label:before {
+            background-color: #067692 !important;
+        }
+        label {
+            font-size: 12px !important;
+        }
+    }
+}

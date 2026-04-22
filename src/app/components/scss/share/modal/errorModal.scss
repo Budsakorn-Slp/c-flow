@@ -1,0 +1,66 @@
+.module.errorModal {
+  > .header {
+    border: none !important;
+    padding: 15px !important;
+    background-color: $primary;
+  }
+  > .actions {
+    border: none !important;
+    padding: 15px !important;
+  }
+
+  .boxHeaderContent {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .boxImageClose {
+      width: $sizeIconCloseModalErrorWidth;
+      height: $sizeIconCloseModalErrorHeight;
+      display: inline-block;
+      position: absolute;
+      right: 15px;
+      top: 15px;
+      opacity: 0.3;
+      cursor: pointer;
+      img {
+        display: block !important;
+        width: 100%;
+        height: 100%;
+      }
+      &:hover {
+        opacity: unset;
+      }
+    }
+
+    .boxImageLogo {
+      width: $sizeIconLogoModalErrorWidth;
+      height: $sizeIconLogoModalErrorHeight;
+      display: inline-block;
+      img {
+        display: block !important;
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+
+  .itemError {
+    padding: 10px 0 !important;
+  }
+
+  .detailError {
+    margin: 0;
+    @extend .fontMini;
+    &.header {
+      font-weight: bold;
+      @extend .fontHeader;
+    }
+    &.detail {
+      @extend .fontBody;
+    }
+  }
+  .boxErrorParam {
+    padding-left: 15px;
+  }
+}

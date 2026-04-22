@@ -1,0 +1,17 @@
+{
+    "master": {
+        "setings": "การตั้งค่า",
+        "noData": "ไม่พบข้อมูล",
+        "oilPrice" : "ราคาน้ำมัน",
+        "detailOilPriceTitle" : "(ราคาขายปลีก กทม. และปริมณฑล)",
+        "exchange" : "อัตราค่าแลกเปลี่ยน",
+        "buyingSight" : "ซื้อตั๋วเงิน",
+        "buyingTransfer" : "ซื้อเงินโอน",
+        "selling" : "อัตราขายถัวเฉลี่ย",
+        "updateDate": "ราคาน้ำมันเปลี่ยนแปลงล่าสุด",
+        "announcements": "ประกาศ"
+    },
+    "unit": {
+        "baht": "บาท"
+    }
+}

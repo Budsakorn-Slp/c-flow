@@ -1,0 +1,23 @@
+{
+    "userProfile": {
+        "firstNameTh": "ชื่อ (ภาษาไทย)",
+        "lastNameTh": "นามสกุล (ภาษาไทย)",
+        "firstNameEn": "ชื่อ (ภาษาอังกฤษ)",
+        "lastNameEn": "นามสกุล (ภาษาอังกฤษ)",
+        "nickname": "ชื่อเล่น",
+        "gender": "เพศ",
+        "teltphone": "เบอร์โทรศัพท์",
+        "ext": "เบอร์ต่อ",
+        "phoneNumber": "เบอร์โทรศัพท์มือถือ",
+        "mobile": "เบอร์โทรศัพท์มือถือ",
+        "dateOfBirth": "วัน เดือน ปีเกิด",
+        "profileTitle": "ข้อความโปรไฟล์",
+        "showMobile": "แสดงเบอร์โทรศัพท์",
+        "updateProfileDate": "แก้ไขโปรไฟล์ล่าสุด",
+        "dayWorking": "อายุงาน"
+    },
+    "userList" : {
+        "empId" : "รหัสพนักงาน",
+        "total" : "คน"
+    }
+}

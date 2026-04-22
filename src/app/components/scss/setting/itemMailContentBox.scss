@@ -1,0 +1,29 @@
+.module.itemMailContentBox {
+  width: 100%;
+  .boxEnabled {
+    display: flex;
+    p {
+      font-weight: bold;
+      margin-right: 1rem;
+    }
+  }
+
+  .boxMailContent {
+    .boxSubject {
+    }
+    .boxContent {
+    }
+
+    .boxSubject,
+    .boxContent {
+      .subject {
+        font-weight: bold;
+        margin: 0;
+      }
+
+      .detail {
+        margin-left: 1rem;
+      }
+    }
+  }
+}

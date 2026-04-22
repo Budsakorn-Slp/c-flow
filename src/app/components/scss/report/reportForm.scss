@@ -1,0 +1,141 @@
+.reportForm {
+  .stepHeader {
+    h1 {
+      color: $primary;
+    }
+  }
+  .contentReportInfomation {
+    display: inline-flex;
+    height: 220px;
+    overflow-y: scroll;
+  }
+  .accordionItem {
+    display: inline-flex;
+    h1 {
+      margin: 0;
+      color: $primary;
+    }
+    i.icon {
+      margin: 7px 0 0 0 !important;
+    }
+  }
+  .subItem2 {
+    padding: 15px 40px;
+    border: 2px solid rgba(34, 36, 38, 0.15);
+    border-radius: 5px;
+    margin: 0px 10px;
+    margin-bottom: 20px;
+  }
+  .subItem2 :last-child {
+    margin-bottom: 0px;
+  }
+  .subItemError {
+    background-color: #fba7a773;
+    color: #4e4e4e;
+  }
+  .noMargin {
+    margin: 0 !important;
+  }
+  .dataLabelItem {
+    height: 20px;
+    display: inline-flex;
+    position: absolute;
+    /* text-align: center; */
+    /* width: 100%; */
+    padding-left: 1rem;
+  }
+
+  // .finItem {
+  //   border: 1px solid $gray2;
+  //   border-radius: 5px;
+  //   padding: 10px 20px;
+  //   .btnActionGroup {
+  //     margin-top: 20px !important;
+  //     width: 100% !important;
+  //   }
+  // }
+  // .finItem:first-child {
+  //   margin-top: 20px;
+  // }
+  // .tubeItem {
+  //   border-bottom: 1px solid $gray2;
+  //   padding-bottom: 10px;
+  //   padding: 5px 15px;
+  //   .btnActionGroup {
+  //     margin-top: 20px !important;
+  //     width: 100% !important;
+  //   }
+  // }
+  // .tubeItem:last-child {
+  //   border: none;
+  // }
+  .viewSummaryItem {
+    padding: 10px 30px;
+    .generateCode {
+      padding: 10px;
+      border: 1px dotted #b8b8b8;
+      border-radius: 5px;
+      background-color: #d5eafd69;
+      h2 {
+        padding: 10px 0px;
+      }
+    }
+  }
+  .error {
+    color: red;
+  }
+  .viewSummaryHeader {
+    display: contents;
+    font-size: 20px;
+  }
+  .viewSummarySubHeader {
+    font-size: 17px;
+  }
+  .radioSpecial {
+    font-size: 14px !important;
+    padding-bottom: 14px;
+  }
+  .checkBoxAssambly {
+    font-size: 14px !important;
+    padding-bottom: 14px;
+  }
+  .btnRightConfirm {
+    float: right;
+    vertical-align: middle;
+  }
+  .tubeItem {
+    padding: 15px 20px;
+    border: 1px #ccc dotted;
+    border-radius: 10px;
+    margin-bottom: 5px;
+  }
+  .finItem,
+  .plateItem {
+    padding: 10px 25px !important;
+    border: 1px #ccc dotted;
+    border-radius: 10px;
+    background-color: #f3f3f3;
+    margin-bottom: 5px;
+  }
+  .finItem.validateError,
+  .plateItem.validateError {
+    background-color: #fde5e5;
+  }
+
+  .accordionError,
+  .ui.styled.accordion .title.accordionError {
+    background-color: rgb(255, 194, 194);
+  }
+
+  .accordionSuccess,
+  .ui.styled.accordion .title.accordionSuccess {
+    background-color: rgb(208, 255, 194);
+  }
+  
+}
+.actionLog{
+  margin-top: 50px;
+  .viewCommentHeader{
+    font-size:small;
+  }
+}

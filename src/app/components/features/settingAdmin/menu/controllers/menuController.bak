@@ -1,0 +1,106 @@
+import React from 'react';
+import { withRouter } from 'react-router-dom';
+import {  translate } from 'react-switch-lang';
+import { compose, lifecycle } from 'recompose';
+import { connect } from 'react-redux';
+import {  Button } from 'semantic-ui-react';
+import 'react-toastify/dist/ReactToastify.css';
+import MenuView from '../views/menuView';
+import { getAllCookies } from '../../../../../../lib';
+import { getUserMenuById, changeMenuFav } from '../../../../../redux/actions/users';
+import { getAllMenu, getMenuDefault } from '../../../../../redux/actions/menu';
+import { getDefaultMenu, getAllMenuData } from '../../../../../redux/selectors/menu';
+class MenuManageController extends React.Component {
+    constructor(props) {
+        super(props);
+        this.state = {
+            // userId: null
+            datas: [
+                {
+                    nameTh: 'ทีม',
+                    nameEn: 'Teams',
+                    menuTypeId: '645a1f557702154124087da8',
+                    redirectUrl: 'google.com',
+                    canFav: true,
+                    id: '1234'
+                },
+                {
+                    nameTh: 'ทีม2',
+                    nameEn: 'Teams2',
+                    menuTypeId: '645a1f558802154124087da8',
+                    redirectUrl: 'yahoo.com',
+                    canFav: false,
+                    id: '1235'
+                }
+            ],
+            user: getAllCookies()
+        };
+    }
+    componentDidMount() {
+        const { user } = this.state;
+        const userId = user.user_id;
+        this.props.getUserMenuById(userId);
+        this.props.getMenuDefault();
+        this.props.getAllMenu();
+    }
+    toPageCreateMenu = () => {
+        // let url = '/adminSetting/user/create';
+        // window.history.pushState('', '', url);
+
+        this.props.history.replace('/adminSetting/menu/create');
+    };
+    toPageUpdatemenu = (id) => {
+        // let url = '/adminSetting/social/create';
+        // window.history.pushState('', '', url);
+        // window.location.reload();
+        this.props.history.replace(`/adminSetting/menu/update/${id}`);
+    };
+    render() {
+        const { t, allManuData } = this.props;
+        const { datas } = this.state;
+        console.log('allManuData', allManuData);
+        return (
+            <React.Fragment>
+                <div className="!flex !justify-end !mb-4 ">
+                    <Button circular icon="plus circle" content={t('common.create')} size="large" onClick={this.toPageCreateMenu} disabled/>
+                </div>
+                {/* <div>Menu Page</div> */}
+                <MenuView datas={datas} allManuData={allManuData} toPageUpdatemenu={this.toPageUpdatemenu} />
+            </React.Fragment>
+        );
+    }
+}
+
+export default compose(
+    withRouter,
+    translate,
+    connect(
+        (state, props) => ({
+            defaultMenuData: getDefaultMenu(state),
+            allManuData: getAllMenuData(state)
+        }),
+        (
+            dispatch,
+            {
+                history,
+                match: {
+                    params: { id }
+                }
+            }
+        ) => ({
+            getUserMenuById(id, action) {
+                dispatch(getUserMenuById(id, action));
+            },
+            changeMenuFav(body, action) {
+                dispatch(changeMenuFav(body, action));
+            },
+            getAllMenu() {
+                dispatch(getAllMenu());
+            },
+            getMenuDefault() {
+                dispatch(getMenuDefault());
+            }
+        })
+    ),
+    lifecycle({})
+)(MenuManageController);
